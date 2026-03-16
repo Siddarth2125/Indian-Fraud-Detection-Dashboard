@@ -1,0 +1,3201 @@
+category,subcategory,platform_found,language,label,sector
+Echallan_Scam,Overspeeding,SMS,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,SMS,English,0,
+Lottery_Scam,Tax_Fee,Telegram,English,1,Education
+Courier_Scam,Expedite_Fee,Email,English,1,IT
+KYC_Legitimate,Credit Transaction,Email,English,0,
+KYC_Legitimate,OTP,Email,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,WhatsApp,English,0,
+Job_Scam,TikTok_Likes,Call,English,1,Education
+Courier_Scam,India_Post,WhatsApp,English,1,IT
+KYC_Suspension,Verification,WhatsApp,English,1,IT
+Courier_Scam,Return_Threat,WhatsApp,English,1,IT
+Electricity_Legitimate,Due_Date_Reminder,App Notification,English,0,
+Echallan_Scam,Confiscation_Threat,SMS,English,1,IT
+Digital_Arrest_Legitimate,Security_Alert,App Notification,English,0,
+Job_Legitimate,Application_Status,SMS,English,0,
+Digital_Arrest,Fake_Warrant,Telegram,English,1,IT
+Digital_Arrest_Legitimate,OTP_Alert,SMS,English,0,
+Courier_Legitimate,Order Update,Email,English,0,
+Tax_Legitimate,GST_Registration,WhatsApp,English,0,
+KYC_Legitimate,UPI Confirmation,WhatsApp,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,Email,English,0,
+Courier_Legitimate,Booking,SMS,English,0,
+Courier_Scam,International_Shipment,Email,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,SMS,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Echallan_Scam,Confiscation_Threat,WhatsApp,English,1,IT
+Echallan_Scam,Overspeeding,WhatsApp,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,WhatsApp,English,0,
+Lottery_Scam,Flipkart_Spoof,Telegram,English,1,Education
+Tax_Legitimate,OTP_Alert,SMS,English,0,
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+Digital_Arrest_Legitimate,Security_Alert,WhatsApp,English,0,
+Courier_Scam,Expedite_Fee,Call,English,1,IT
+Job_Scam,VIP_Task,Telegram,English,1,Education
+Job_Scam,Bonus_Event,Email,English,1,Education
+Job_Legitimate,Interview_Call,Email,English,0,
+Digital_Arrest,Hacking_Claim,Telegram,English,1,IT
+KYC_Suspension,Account_Suspension,SMS,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Job_Scam,Profile_Match,Telegram,English,1,Education
+Courier_Scam,Authority_Fee,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Job_Legitimate,Recruiter_Action,WhatsApp,English,0,
+Echallan_Legitimate,Payment Confirmation,SMS,English,0,
+Lottery_Scam,Event_Lucky_Draw,Telegram,English,1,Education
+Echallan_Scam,Blacklisted_Vehicle,Call,English,1,IT
+Lottery_Scam,Snapdeal_Spoof,WhatsApp,English,1,Education
+Courier_Legitimate,Order Update,Email,English,0,
+Courier_Scam,Identity_Verification,WhatsApp,English,1,IT
+Job_Scam,Initial_Contact,WhatsApp,English,1,Education
+KYC_Legitimate,KYC Confirmation,App Notification,English,0,
+Lottery_Scam,Survey_Winner,Email,English,1,Education
+Courier_Scam,Prize_Delivery,Call,English,1,IT
+Echallan_Scam,Lok_Adalat,Call,English,1,IT
+Lottery_Scam,Gift_Card,Email,English,1,Education
+Electricity_Scam,Token_Payment,WhatsApp,English,1,IT
+Lottery_Scam,Walmart_Spoof,Call,English,1,Education
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Electricity_Legitimate,Due_Date_Reminder,Official Website,English,0,
+Tax_Legitimate,Refund_Notification,Email,English,0,
+Lottery_Scam,Railways_Spoof,SMS,English,1,Education
+Lottery_Scam,Web_Winner,SMS,English,1,Education
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Echallan_Legitimate,E-Challan Notification,SMS,English,0,
+Courier_Scam,Identity_Verification,Telegram,English,1,IT
+Tax_Legitimate,OTP_Alert,SMS,English,0,
+Lottery_Scam,Snapdeal_Spoof,SMS,English,1,Education
+KYC_Suspension,Document_Rejection,SMS,English,1,IT
+Lottery_Scam,Wallet_Reward,SMS,English,1,Education
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Job_Legitimate,Interview_Call,App Notification,English,0,
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Electricity_Scam,Verification_Call,WhatsApp,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Passport_Status,Email,English,0,
+KYC_Suspension,Service_Block,Call,English,1,IT
+Lottery_Scam,Event_Lucky_Draw,Telegram,English,1,Education
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Tax_Legitimate,TDS_Alert,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Echallan_Scam,QR_Scam,Email,English,1,IT
+Electricity_Scam,Phishing_Link,Telegram,English,1,IT
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Tax_Legitimate,OTP_Alert,Official Portal,English,0,
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+Digital_Arrest,ED_Spoof,Call,English,1,IT
+KYC_Legitimate,Balance Alert,SMS,English,0,
+Job_Scam,Training_Fee,Email,English,1,Education
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Electricity_Scam,WhatsApp_Update,WhatsApp,English,1,IT
+Echallan_Scam,Due_Date,Telegram,English,1,IT
+Job_Legitimate,OTP_Alert,SMS,English,0,
+Tax_Refund_Scam,IRS_Spoof,Email,English,1,IT
+KYC_Legitimate,Credit Transaction,App Notification,English,0,
+Echallan_Scam,Due_Date,SMS,English,1,IT
+Digital_Arrest,Terror_Funding,Call,English,1,IT
+Electricity_Scam,Typo_Detection_Bypass,SMS,English,1,IT
+Lottery_Scam,Wallet_Reward,Email,English,1,Education
+Tax_Refund_Scam,KYC_Pending,WhatsApp,English,1,IT
+Tax_Refund_Scam,Filing_Error,SMS,English,1,IT
+KYC_Legitimate,Debit Transaction,App Notification,English,0,
+Courier_Scam,Invalid_Address,SMS,English,1,IT
+Courier_Scam,Verification,SMS,English,1,IT
+Tax_Legitimate,OTP_Alert,Email,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,App Notification,English,0,
+Lottery_Scam,Cash_Prize,Telegram,English,1,Education
+Courier_Scam,Return_Threat,Email,English,1,IT
+Lottery_Legitimate,Flipkart_SuperCoins,Flipkart,English,0,
+KYC_Suspension,Service_Limitation,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Job_Scam,Investment_Task,Email,English,1,Education
+Digital_Arrest_Legitimate,Aadhaar_Update,UIDAI Portal,English,0,
+Electricity_Legitimate,Registration_Confirmation,Email,English,0,
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Courier_Scam,Ecom_Order,SMS,English,1,IT
+Tax_Legitimate,OTP_Alert,WhatsApp,English,0,
+Tax_Legitimate,ITR_Processing_Alert,App Notification,English,0,
+Electricity_Scam,Disconnection_930,Telegram,English,1,IT
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Job_Scam,HR_Spoof,Email,English,1,Education
+Electricity_Scam,Typo_Detection_Bypass,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Courier_Scam,Address_Update,Call,English,1,IT
+Digital_Arrest,Initial_Hook,SMS,English,1,IT
+Electricity_Legitimate,Registration_Confirmation,WhatsApp,English,0,
+Tax_Legitimate,General_Notification,SMS,English,0,
+Job_Scam,YouTube_Task,Email,English,1,Education
+KYC_Suspension,Verification,Call,English,1,IT
+Electricity_Scam,Spelling_Errors,Telegram,English,1,IT
+Job_Legitimate,Job_Alert,App Notification,English,0,
+Electricity_Legitimate,Maintenance_Alert,Email,English,0,
+Echallan_Scam,Multiple_Fines,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,Passport Seva,English,0,
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+Electricity_Legitimate,Meter_Reading_Alert,Email,English,0,
+Digital_Arrest_Legitimate,Vaccination_Update,WhatsApp,English,0,
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+Tax_Refund_Scam,Underreported_Income,SMS,English,1,IT
+Tax_Legitimate,Refund_Notification,SMS,English,0,
+Tax_Refund_Scam,Inflation_Check,SMS,English,1,IT
+Tax_Refund_Scam,Refund_Approved,SMS,English,1,IT
+Courier_Scam,Festive_Fraud,SMS,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,Email,English,0,
+Electricity_Scam,Token_Payment,Call,English,1,IT
+Courier_Scam,Fake_Customs,Call,English,1,IT
+Tax_Legitimate,OTP_Alert,SMS,English,0,
+KYC_Suspension,SBI_YONO,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,WhatsApp,English,0,
+Electricity_Scam,App_Download,Email,English,1,IT
+Digital_Arrest,Terror_Funding,SMS,English,1,IT
+Digital_Arrest_Legitimate,Security_Alert,App Notification,English,0,
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Electricity_Scam,WhatsApp_Update,Telegram,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,Email,English,0,
+Lottery_Scam,Amazon_Rewards,SMS,English,1,Education
+KYC_Suspension,PAN_Linking,Email,English,1,IT
+Digital_Arrest_Legitimate,Vaccination_Update,Email,English,0,
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Echallan_Scam,Impound_Threat,SMS,English,1,IT
+KYC_Suspension,PAN_Expiry,Call,English,1,IT
+Lottery_Scam,Cashback,SMS,English,1,Education
+Electricity_Scam,Token_Payment,Email,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+KYC_Legitimate,Balance Alert,SMS,English,0,
+Digital_Arrest_Legitimate,Passport_Status,Passport Seva,English,0,
+Electricity_Legitimate,Disconnection_Notice,Consumer Forum,English,0,
+Tax_Refund_Scam,Penalty_Threat,WhatsApp,English,1,IT
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Digital_Arrest,Narcotics_Claim,Telegram,English,1,IT
+Lottery_Scam,Quiz_Winner,Telegram,English,1,Education
+Lottery_Scam,Survey_Winner,Call,English,1,Education
+Courier_Scam,Missed_Parcel,SMS,English,1,IT
+KYC_Suspension,Service_Block,WhatsApp,English,1,IT
+Courier_Scam,Prize_Delivery,Call,English,1,IT
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Tax_Refund_Scam,Exemption_Offer,Email,English,1,IT
+Electricity_Legitimate,General_Notification,SMS,English,0,
+Lottery_Scam,Snapdeal_Spoof,Telegram,English,1,Education
+Tax_Legitimate,ITR_Filing_Confirmation,App Notification,English,0,
+Echallan_Scam,Helmet_Violation,Email,English,1,IT
+Lottery_Scam,Amazon_Rewards,SMS,English,1,Education
+Digital_Arrest,Fake_Court,Skype,English,1,IT
+Electricity_Scam,Due_Update,Telegram,English,1,IT
+Digital_Arrest,Police_Spoof,SMS,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Tax_Refund_Scam,Vishing_Threat,Email,English,1,IT
+KYC_Suspension,Temporary_Lock,SMS,English,1,IT
+Job_Scam,Training_Fee,SMS,English,1,Education
+Job_Legitimate,Application_Status,Reddit r/india,English,0,
+Lottery_Scam,Web_Winner,Call,English,1,Education
+KYC_Suspension,Security_Alert,Call,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Digital_Arrest,NIA_Spoof,Email,English,1,IT
+Job_Legitimate,OTP_Alert,Email,English,0,
+Electricity_Legitimate,Disconnection_Notice,App Notification,English,0,
+Tax_Refund_Scam,Discrepancy,Email,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+Courier_Scam,Expedite_Fee,Telegram,English,1,IT
+Courier_Scam,Address_Update,SMS,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Tax_Legitimate,TDS_Alert,WhatsApp,English,0,
+Job_Scam,Training_Fee,Call,English,1,Education
+Tax_Legitimate,ITR_Filing_Confirmation,SMS,English,0,
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+KYC_Suspension,Document_Rejection,Email,English,1,IT
+Job_Scam,Movie_Review,WhatsApp,English,1,Education
+Tax_Refund_Scam,Document_Verification,Telegram,English,1,IT
+Echallan_Scam,APK_Malware,Telegram,English,1,IT
+Digital_Arrest,Narcotics_Claim,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,WhatsApp,English,0,
+Digital_Arrest,Money_Laundering,Email,English,1,IT
+KYC_Suspension,India_Post_KYC,Email,English,1,IT
+Lottery_Legitimate,Credit_Card_Rewards,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Vaccination_Update,Email,English,0,
+Job_Scam,Amazon_WFH,Email,English,1,Education
+Job_Scam,Trust_Building,Email,English,1,Education
+Job_Scam,YouTube_Task,WhatsApp,English,1,Education
+Tax_Refund_Scam,Pending_Credit,Email,English,1,IT
+Tax_Refund_Scam,KYC_Pending,SMS,English,1,IT
+Echallan_Scam,Malware_Attachment,WhatsApp,English,1,IT
+Job_Scam,Movie_Review,Call,English,1,Education
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Tax_Legitimate,GST_Registration,SMS,English,0,
+Job_Scam,Emotional_Hook,Telegram,English,1,Education
+Digital_Arrest_Legitimate,Security_Alert,App Notification,English,0,
+Job_Scam,Glassdoor_Spoof,WhatsApp,English,1,Education
+Echallan_Legitimate,Payment Confirmation,Email,English,0,
+Job_Scam,Amazon_WFH,Email,English,1,Education
+Echallan_Legitimate,Registration Renewal,App Notification,English,0,
+Electricity_Scam,Verification_Call,Email,English,1,IT
+Job_Scam,Interview_Pass,Call,English,1,Education
+Digital_Arrest,PAN_Link,Email,English,1,IT
+Job_Scam,Emotional_Hook,SMS,English,1,Education
+Job_Legitimate,Job_Alert,App Notification,English,0,
+KYC_Legitimate,UPI Confirmation,WhatsApp,English,0,
+Job_Legitimate,Application_Status,Email,English,0,
+Job_Legitimate,Recruiter_Action,App Notification,English,0,
+KYC_Suspension,SBI_YONO,WhatsApp,English,1,IT
+KYC_Suspension,India_Post_KYC,Call,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,SMS,English,0,
+Electricity_Scam,App_Download,SMS,English,1,IT
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,SMS,English,0,
+Lottery_Scam,Event_Lucky_Draw,SMS,English,1,Education
+KYC_Suspension,Account_Suspension,Email,English,1,IT
+Courier_Scam,Prize_Delivery,Call,English,1,IT
+Echallan_Scam,Impound_Threat,Call,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Tax_Refund_Scam,GST_Suspension,SMS,English,1,IT
+Digital_Arrest,Terror_Funding,SMS,English,1,IT
+Tax_Refund_Scam,Bank_Update,WhatsApp,English,1,IT
+Courier_Scam,International_Shipment,Email,English,1,IT
+Tax_Legitimate,General_Notification,Official Portal,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,SMS,English,0,
+KYC_Suspension,Security_Alert,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Lottery_Scam,Survey_Winner,SMS,English,1,Education
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Electricity_Scam,TNEB_Spoof,Call,English,1,IT
+Echallan_Scam,Malware_Attachment,Call,English,1,IT
+KYC_Suspension,Service_Block,Call,English,1,IT
+Job_Legitimate,Interview_Status,WhatsApp,English,0,
+Echallan_Scam,Helmet_Violation,SMS,English,1,IT
+Electricity_Scam,Typo_Detection_Bypass,Call,English,1,IT
+Electricity_Legitimate,General_Notification,App Notification,English,0,
+Job_Legitimate,Application_Status,App Notification,English,0,
+Job_Scam,SEO_Boost,WhatsApp,English,1,Education
+Echallan_Scam,Multiple_Fines,SMS,English,1,IT
+Echallan_Scam,Discount_Trap,Telegram,English,1,IT
+Electricity_Legitimate,Disconnection_Notice,WhatsApp,English,0,
+Digital_Arrest,Fake_Warrant,WhatsApp,English,1,IT
+Tax_Legitimate,ITR_Processing_Alert,App Notification,English,0,
+Electricity_Legitimate,Disconnection_Notice,Official Document,English,0,
+Electricity_Scam,Service_Ending,Call,English,1,IT
+Echallan_Scam,APK_Malware,Call,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,Email,English,0,
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Digital_Arrest,ED_Spoof,Email,English,1,IT
+Tax_Refund_Scam,Payment_Inaccurate,Telegram,English,1,IT
+KYC_Suspension,Call_Back,Email,English,1,IT
+KYC_Suspension,India_Post_KYC,Email,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Job_Legitimate,Interview_Call,Company Career Page,English,0,
+Electricity_Scam,Executive_Call,SMS,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,Paytm,English,0,
+Echallan_Scam,Mobile_Update,Call,English,1,IT
+Courier_Scam,Tracking_Link,SMS,English,1,IT
+Electricity_Scam,Service_Suspension,WhatsApp,English,1,IT
+Tax_Refund_Scam,Tax_Credit,Call,English,1,IT
+Electricity_Legitimate,Meter_Reading_Alert,SMS,English,0,
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Electricity_Scam,Urgent_Contact,Telegram,English,1,IT
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+KYC_Suspension,Account_Review,SMS,English,1,IT
+Lottery_Scam,KBC_Draw,WhatsApp,English,1,Education
+KYC_Suspension,SBI_Block,Email,English,1,IT
+Job_Scam,Investment_Task,Telegram,English,1,Education
+Digital_Arrest,Social_Media_Crime,Telegram,English,1,IT
+Electricity_Scam,Token_Payment,Call,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,Official Website,English,0,
+Electricity_Scam,MSEB_Spoof,Call,English,1,IT
+Digital_Arrest,Trafficking_Claim,WhatsApp,English,1,IT
+Job_Legitimate,Job_Recommendation,SMS,English,0,
+Courier_Scam,Ecom_Order,SMS,English,1,IT
+Digital_Arrest_Legitimate,Vaccination_Update,Email,English,0,
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Electricity_Legitimate,Maintenance_Alert,SMS,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Courier_Scam,India_Post,Call,English,1,IT
+Echallan_Scam,Helmet_Violation,WhatsApp,English,1,IT
+Job_Legitimate,Application_Status,App Notification,English,0,
+KYC_Suspension,Mandatory_Update,SMS,English,1,IT
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+Tax_Refund_Scam,Discrepancy,Call,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+KYC_Legitimate,Account Statement,WhatsApp,English,0,
+Lottery_Scam,Bank_Verification,SMS,English,1,Education
+Tax_Refund_Scam,Bank_Update,Telegram,English,1,IT
+KYC_Suspension,Profile_Update,Call,English,1,IT
+Echallan_Scam,Overspeeding,SMS,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Job_Legitimate,Application_Status,App Notification,English,0,
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Document_Confirmation,DigiLocker,English,0,
+Tax_Refund_Scam,Payment_Inaccurate,SMS,English,1,IT
+Digital_Arrest_Legitimate,Vaccination_Update,CoWIN Portal,English,0,
+Job_Legitimate,Interview_Call,Email,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,SMS,English,0,
+Echallan_Scam,Fine_Payment,Email,English,1,IT
+KYC_Suspension,Security_Alert,SMS,English,1,IT
+Echallan_Legitimate,Payment Confirmation,WhatsApp,English,0,
+Courier_Scam,BlueDart_Spoof,WhatsApp,English,1,IT
+KYC_Legitimate,Debit Transaction,Email,English,0,
+Digital_Arrest_Legitimate,Security_Alert,SMS,English,0,
+Electricity_Scam,Urgent_Threat,Email,English,1,IT
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+KYC_Suspension,Vishing_Script,SMS,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Lottery_Scam,Cashback,SMS,English,1,Education
+Echallan_Legitimate,Registration Renewal,App Notification,English,0,
+Job_Legitimate,Application_Status,App Notification,English,0,
+Tax_Refund_Scam,Evasion_Alert,Email,English,1,IT
+Tax_Refund_Scam,Penalty_Threat,SMS,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,SMS,English,0,
+Tax_Refund_Scam,Penalty_Threat,WhatsApp,English,1,IT
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Electricity_Scam,Bill_Not_Found,SMS,English,1,IT
+Digital_Arrest_Legitimate,Document_Confirmation,DigiLocker,English,0,
+Courier_Scam,Return_Prevention,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Job_Legitimate,Application_Status,Email,English,0,
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Echallan_Legitimate,Registration Renewal,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+KYC_Legitimate,KYC Confirmation,WhatsApp,English,0,
+Echallan_Scam,Mobile_Update,WhatsApp,English,1,IT
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Job_Scam,TikTok_Likes,SMS,English,1,Education
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+KYC_Legitimate,OTP,App Notification,English,0,
+Digital_Arrest,ED_Spoof,Email,English,1,IT
+Electricity_Scam,Due_Update,SMS,English,1,IT
+Tax_Legitimate,General_Notification,Official Portal,English,0,
+KYC_Suspension,SBI_Spoof,SMS,English,1,IT
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Tax_Legitimate,OTP_Alert,Official Portal,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,Email,English,0,
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Security_Alert,Email,English,0,
+KYC_Suspension,Call_Back,SMS,English,1,IT
+Lottery_Legitimate,Amazon_Gift_Card,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Document_Confirmation,WhatsApp,English,0,
+Courier_Scam,Ecom_Order,WhatsApp,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,Email,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,App Notification,English,0,
+Lottery_Scam,Quiz_Winner,WhatsApp,English,1,Education
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Echallan_Scam,Confiscation_Threat,Telegram,English,1,IT
+Electricity_Scam,Disconnection_930,SMS,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,App Notification,English,0,
+Job_Scam,TikTok_Likes,WhatsApp,English,1,Education
+Job_Scam,Product_Booster,SMS,English,1,Education
+Digital_Arrest,Narcotics_Claim,WhatsApp Call,English,1,IT
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Electricity_Scam,Disconnection_Brents,SMS,English,1,IT
+Electricity_Scam,Disconnection,Email,English,1,IT
+Job_Legitimate,Job_Alert,SMS,English,0,
+Echallan_Scam,QR_Scam,SMS,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,SMS,English,0,
+Tax_Legitimate,OTP_Alert,App Notification,English,0,
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Lottery_Scam,Amazon_Pay,SMS,English,1,Education
+Echallan_Legitimate,Fastag Alert,Official Portal,English,0,
+Digital_Arrest,ED_Spoof,Call,English,1,IT
+Lottery_Scam,Gift_Card,Telegram,English,1,Education
+Digital_Arrest,Threat_Family,SMS,English,1,IT
+Courier_Scam,BlueDart_Spoof,Call,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,App Notification,English,0,
+Job_Legitimate,Application_Status,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,Official Website,English,0,
+Digital_Arrest_Legitimate,Passport_Status,App Notification,English,0,
+Lottery_Scam,Ecom_Reward,WhatsApp,English,1,Education
+Job_Scam,Movie_Review,Email,English,1,Education
+Electricity_Scam,Service_Ending,WhatsApp,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+KYC_Suspension,Account_Suspension,WhatsApp,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+Digital_Arrest,Narcotics_Claim,Telegram,English,1,IT
+Tax_Legitimate,Tax_Payment_Confirmation,App Notification,English,0,
+Echallan_Scam,Due_Date,SMS,English,1,IT
+Tax_Refund_Scam,Malware_Link,SMS,English,1,IT
+Echallan_Legitimate,E-Challan Notification,SMS,English,0,
+Courier_Scam,Missed_Parcel,Email,English,1,IT
+Tax_Refund_Scam,Pending_Credit,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,Cybercrime Portal,English,0,
+Tax_Legitimate,GST_Return_Filing,WhatsApp,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,Axis Bank,English,0,
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+Electricity_Legitimate,Registration_Confirmation,Official Website,English,0,
+KYC_Suspension,Service_Limitation,WhatsApp,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Job_Legitimate,Interview_Status,App Notification,English,0,
+Electricity_Legitimate,Disconnection_Notice,App Notification,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,Cybercrime Portal,English,0,
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Tax_Legitimate,GST_Registration,WhatsApp,English,0,
+Electricity_Scam,Verification_Call,Telegram,English,1,IT
+Echallan_Scam,Blacklisted_Vehicle,Email,English,1,IT
+Lottery_Scam,Wallet_Reward,SMS,English,1,Education
+KYC_Suspension,SBI_YONO,WhatsApp,English,1,IT
+Courier_Scam,Shipping_Error,SMS,English,1,IT
+Courier_Scam,Tracking_Link,WhatsApp,English,1,IT
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Courier_Scam,Failed_Contact,Telegram,English,1,IT
+KYC_Legitimate,Account Statement,Email,English,0,
+Courier_Legitimate,Tracking Alert,Email,English,0,
+Electricity_Legitimate,Registration_Confirmation,App Notification,English,0,
+Tax_Refund_Scam,Unusual_Activity,SMS,English,1,IT
+KYC_Legitimate,KYC Confirmation,WhatsApp,English,0,
+Tax_Refund_Scam,Bank_Error,WhatsApp,English,1,IT
+Job_Scam,YouTube_Task,Call,English,1,Education
+Echallan_Legitimate,Payment Confirmation,SMS,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+Lottery_Scam,KBC_Spoof,Call,English,1,Education
+KYC_Legitimate,OTP,Email,English,0,
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,App Notification,English,0,
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Lottery_Scam,Gift_Card,Telegram,English,1,Education
+Electricity_Legitimate,Maintenance_Alert,SMS,English,0,
+Electricity_Scam,Disconnection,Telegram,English,1,IT
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Echallan_Legitimate,E-Challan Notification,SMS,English,0,
+Echallan_Legitimate,Fastag Alert,Consumer Forum,English,0,
+Electricity_Scam,Disconnection,WhatsApp,English,1,IT
+KYC_Suspension,SBI_Spoof,WhatsApp,English,1,IT
+Lottery_Scam,Flipkart_Spoof,Call,English,1,Education
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Lottery_Scam,Wallet_Reward,Call,English,1,Education
+Tax_Legitimate,Tax_Payment_Confirmation,SMS,English,0,
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Electricity_Scam,Spelling_Errors,WhatsApp,English,1,IT
+Courier_Scam,India_Post,Email,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,Email,English,0,
+Echallan_Scam,APK_Malware,Call,English,1,IT
+Electricity_Scam,Service_Ending,SMS,English,1,IT
+Tax_Legitimate,Refund_Notification,Email,English,0,
+Echallan_Scam,Speed_Camera,Email,English,1,IT
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Lottery_Legitimate,PhonePe_Cashback,PhonePe,English,0,
+Job_Legitimate,Interview_Call,SMS,English,0,
+Tax_Legitimate,OTP_Alert,WhatsApp,English,0,
+KYC_Suspension,24hr_Threat,SMS,English,1,IT
+Job_Scam,Training_Fee,Telegram,English,1,Education
+Tax_Legitimate,ITR_Filing_Confirmation,WhatsApp,English,0,
+Electricity_Scam,MSEB_Spoof,WhatsApp,English,1,IT
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+KYC_Suspension,SBI_Block,WhatsApp,English,1,IT
+Electricity_Legitimate,General_Notification,WhatsApp,English,0,
+Tax_Refund_Scam,Payment_Inaccurate,Email,English,1,IT
+KYC_Suspension,SBI_Block,Call,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+Courier_Scam,India_Post,Call,English,1,IT
+Tax_Legitimate,GST_Return_Filing,Official Portal,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+KYC_Legitimate,Credit Transaction,Email,English,0,
+KYC_Suspension,SBI_Block,Telegram,English,1,IT
+Courier_Scam,Failed_Contact,WhatsApp,English,1,IT
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+KYC_Suspension,Call_Back,Telegram,English,1,IT
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Courier_Scam,Identity_Verification,WhatsApp,English,1,IT
+Electricity_Scam,Disconnection,Call,English,1,IT
+Tax_Legitimate,GST_Return_Filing,SMS,English,0,
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Job_Legitimate,Interview_Status,App Notification,English,0,
+Tax_Refund_Scam,Refund_Approved,SMS,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Digital_Arrest,Money_Laundering,WhatsApp,English,1,IT
+Digital_Arrest,Isolation,Skype,English,1,IT
+KYC_Legitimate,OTP,SMS,English,0,
+Lottery_Scam,Amazon_Pay,SMS,English,1,Education
+Electricity_Scam,Disconnection_830,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Courier_Legitimate,Order Update,Email,English,0,
+Lottery_Scam,Railways_Spoof,Call,English,1,Education
+Echallan_Legitimate,Payment Confirmation,App Notification,English,0,
+KYC_Legitimate,OTP,Email,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,Email,English,0,
+Electricity_Scam,Service_Suspension,Telegram,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+KYC_Legitimate,Debit Transaction,Email,English,0,
+Job_Legitimate,Job_Alert,App Notification,English,0,
+Digital_Arrest_Legitimate,Passport_Status,App Notification,English,0,
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,WhatsApp,English,0,
+Digital_Arrest,Virtual_Court,SMS,English,1,IT
+Courier_Scam,Fake_Customs,Call,English,1,IT
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Courier_Legitimate,Booking,SMS,English,0,
+KYC_Suspension,Final_Notice,Telegram,English,1,IT
+Electricity_Scam,Disconnection,Email,English,1,IT
+Lottery_Legitimate,Credit_Card_Rewards,Email,English,0,
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Electricity_Scam,Phishing_Link,Call,English,1,IT
+Lottery_Scam,Cashback,WhatsApp,English,1,Education
+Tax_Legitimate,Tax_Payment_Confirmation,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Courier_Scam,Missed_Parcel,Email,English,1,IT
+Digital_Arrest,PAN_Link,Email,English,1,IT
+Electricity_Scam,Spelling_Errors,Call,English,1,IT
+Electricity_Scam,Urgent_Contact,SMS,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,Passport Seva,English,0,
+Tax_Legitimate,Refund_Notification,SMS,English,0,
+Job_Legitimate,Interview_Call,SMS,English,0,
+KYC_Legitimate,OTP,App Notification,English,0,
+KYC_Suspension,Account_Hold,WhatsApp,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Lottery_Scam,Event_Lucky_Draw,Call,English,1,Education
+Lottery_Scam,Wallet_Reward,SMS,English,1,Education
+Courier_Scam,Fake_Customs,Telegram,English,1,IT
+Tax_Refund_Scam,Evasion_Alert,Call,English,1,IT
+Echallan_Scam,APK_Malware,Email,English,1,IT
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Tax_Refund_Scam,Evasion_Alert,Call,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Echallan_Scam,Fine_Alert,Call,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,Amazon India,English,0,
+Echallan_Scam,Multiple_Fines,SMS,English,1,IT
+Job_Legitimate,Interview_Call,Company Career Page,English,0,
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Electricity_Legitimate,Payment_Confirmation,WhatsApp,English,0,
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+KYC_Legitimate,Credit Transaction,WhatsApp,English,0,
+Lottery_Scam,Mobile_Lucky,WhatsApp,English,1,Education
+Courier_Scam,Tracking_Link,Telegram,English,1,IT
+Echallan_Legitimate,E-Challan Notification,Email,English,0,
+Courier_Scam,India_Post,Call,English,1,IT
+Echallan_Legitimate,Payment Confirmation,Email,English,0,
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Tax_Legitimate,TDS_Alert,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Lottery_Scam,Mobile_Lucky,Email,English,1,Education
+Tax_Legitimate,Tax_Payment_Confirmation,WhatsApp,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,Email,English,0,
+KYC_Suspension,Security_Alert,Email,English,1,IT
+KYC_Suspension,Account_Hold,Telegram,English,1,IT
+Job_Scam,Survey_Task,Email,English,1,Education
+Electricity_Scam,TNEB_Spoof,SMS,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,App Notification,English,0,
+Echallan_Scam,Lok_Adalat,SMS,English,1,IT
+Tax_Legitimate,GST_Return_Filing,Email,English,0,
+Tax_Legitimate,Tax_Payment_Confirmation,Email,English,0,
+KYC_Legitimate,OTP,SMS,English,0,
+Job_Legitimate,Interview_Status,Company Career Page,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Lottery_Scam,Wallet_Reward,Call,English,1,Education
+Job_Legitimate,Recruiter_Action,LinkedIn Forum,English,0,
+Job_Legitimate,Job_Recommendation,App Notification,English,0,
+Courier_Scam,Expedite_Fee,Email,English,1,IT
+Courier_Scam,Festive_Fraud,WhatsApp,English,1,IT
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+KYC_Legitimate,OTP,SMS,English,0,
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,SMS,English,0,
+Job_Legitimate,Interview_Call,SMS,English,0,
+Job_Legitimate,Job_Alert,SMS,English,0,
+Courier_Scam,India_Post,Email,English,1,IT
+Digital_Arrest,Money_Laundering,Email,English,1,IT
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Tax_Legitimate,GST_Return_Filing,App Notification,English,0,
+Digital_Arrest,Isolation,Email,English,1,IT
+Lottery_Scam,RBI_Clearance,SMS,English,1,Education
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+KYC_Suspension,24hr_Threat,Email,English,1,IT
+KYC_Suspension,SBI_Block,Email,English,1,IT
+Electricity_Scam,Bill_Specific,Email,English,1,IT
+Lottery_Scam,Walmart_Spoof,SMS,English,1,Education
+Echallan_Scam,Overspeeding,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Lottery_Scam,Point_Redemption,SMS,English,1,Education
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+Tax_Refund_Scam,Discrepancy,Telegram,English,1,IT
+Electricity_Scam,Disconnection_Brents,Telegram,English,1,IT
+Electricity_Scam,Disconnection_Brents,Call,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+KYC_Legitimate,Debit Transaction,App Notification,English,0,
+KYC_Suspension,Account_Block,WhatsApp,English,1,IT
+Tax_Refund_Scam,Investigation,SMS,English,1,IT
+Lottery_Scam,Walmart_Spoof,WhatsApp,English,1,Education
+Job_Scam,Interview_Pass,SMS,English,1,Education
+Electricity_Legitimate,Power_Failure_Alert,WhatsApp,English,0,
+Job_Scam,Movie_Review,WhatsApp,English,1,Education
+Electricity_Scam,Fake_Link,Telegram,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+Digital_Arrest,Fund_Audit,WhatsApp,English,1,IT
+KYC_Suspension,Security_Alert,SMS,English,1,IT
+KYC_Suspension,SBI_YONO,Email,English,1,IT
+Tax_Legitimate,TDS_Alert,Official Portal,English,0,
+Echallan_Legitimate,Registration Renewal,Official Portal,English,0,
+KYC_Suspension,Service_Limitation,Email,English,1,IT
+KYC_Legitimate,Balance Alert,Email,English,0,
+Job_Scam,Trust_Building,SMS,English,1,Education
+Echallan_Legitimate,Payment Confirmation,App Notification,English,0,
+Electricity_Legitimate,General_Notification,App Notification,English,0,
+KYC_Suspension,Service_Limitation,WhatsApp,English,1,IT
+Job_Scam,eBay_Task,Call,English,1,Education
+Tax_Legitimate,OTP_Alert,Email,English,0,
+KYC_Suspension,SBI_Block,Telegram,English,1,IT
+Job_Scam,Instagram_Task,Email,English,1,Education
+Electricity_Scam,SMS_Smishing,Call,English,1,IT
+KYC_Suspension,Document_Rejection,Call,English,1,IT
+Lottery_Scam,Amazon_Festive,Email,English,1,Education
+Digital_Arrest,CBI_Spoof,Call,English,1,IT
+Lottery_Scam,Amazon_Rewards,Telegram,English,1,Education
+Electricity_Legitimate,General_Notification,App Notification,English,0,
+Digital_Arrest,PAN_Link,Call,English,1,IT
+KYC_Legitimate,UPI Confirmation,Email,English,0,
+Digital_Arrest,Terror_Funding,Telegram,English,1,IT
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+KYC_Legitimate,OTP,Email,English,0,
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+Courier_Scam,Storage_Fee,Telegram,English,1,IT
+KYC_Legitimate,OTP,Email,English,0,
+Courier_Scam,Fake_Customs,Email,English,1,IT
+Electricity_Legitimate,Due_Date_Reminder,Email,English,0,
+Digital_Arrest,PAN_Link,Call,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,WhatsApp,English,0,
+KYC_Legitimate,Account Statement,Email,English,0,
+Tax_Refund_Scam,Tax_Credit,SMS,English,1,IT
+Job_Scam,Crypto_Payment,Call,English,1,Education
+Courier_Scam,Expedite_Fee,WhatsApp,English,1,IT
+KYC_Legitimate,Debit Transaction,Email,English,0,
+Lottery_Scam,Ecom_Reward,Email,English,1,Education
+Digital_Arrest,CBI_Spoof,SMS,English,1,IT
+KYC_Legitimate,Account Statement,WhatsApp,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+Digital_Arrest,Identity_Misuse,SMS,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+Digital_Arrest,House_Arrest,WhatsApp,English,1,IT
+Tax_Refund_Scam,Bank_Update,SMS,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Echallan_Legitimate,E-Challan Notification,WhatsApp,English,0,
+Echallan_Legitimate,Registration Renewal,SMS,English,0,
+Job_Scam,TikTok_Likes,WhatsApp,English,1,Education
+Job_Legitimate,OTP_Alert,SMS,English,0,
+KYC_Legitimate,Balance Alert,Email,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Digital_Arrest,Police_Spoof,Telegram,English,1,IT
+Digital_Arrest,Passport_Cancel,Email,English,1,IT
+KYC_Suspension,Termination_Threat,SMS,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+Digital_Arrest_Legitimate,Passport_Status,App Notification,English,0,
+Tax_Refund_Scam,Unusual_Activity,WhatsApp,English,1,IT
+Digital_Arrest,Terror_Funding,SMS,English,1,IT
+Digital_Arrest,Fake_Warrant,WhatsApp,English,1,IT
+Courier_Legitimate,Order Update,SMS,English,0,
+Digital_Arrest,CBI_Spoof,Telegram,English,1,IT
+Lottery_Scam,Gift_Card,Email,English,1,Education
+Digital_Arrest_Legitimate,Document_Confirmation,WhatsApp,English,0,
+Echallan_Scam,Signal_Jumping,SMS,English,1,IT
+Job_Scam,Bonus_Event,WhatsApp,English,1,Education
+KYC_Legitimate,Credit Transaction,Email,English,0,
+Courier_Scam,Customs_Fee,Email,English,1,IT
+KYC_Legitimate,UPI Confirmation,Email,English,0,
+Courier_Scam,Failed_Contact,Email,English,1,IT
+KYC_Suspension,OTP_Theft,Call,English,1,IT
+Digital_Arrest,CBI_Spoof,Call,English,1,IT
+Job_Scam,Google_Review,SMS,English,1,Education
+Digital_Arrest_Legitimate,Passport_Status,Passport Seva,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,SMS,English,0,
+Echallan_Legitimate,Payment Confirmation,SMS,English,0,
+Digital_Arrest_Legitimate,Vaccination_Update,Email,English,0,
+Echallan_Scam,Court_Summons,Email,English,1,IT
+Digital_Arrest,House_Arrest,Email,English,1,IT
+Digital_Arrest,Hacking_Claim,WhatsApp Video,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,Amazon India,English,0,
+Digital_Arrest_Legitimate,Vaccination_Update,CoWIN Portal,English,0,
+Courier_Legitimate,Order Update,SMS,English,0,
+KYC_Suspension,Vishing_Script,Call,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,App Notification,English,0,
+KYC_Legitimate,Credit Transaction,App Notification,English,0,
+Electricity_Scam,WhatsApp_Update,Email,English,1,IT
+KYC_Legitimate,Account Statement,SMS,English,0,
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Digital_Arrest,Narcotics_Claim,Email,English,1,IT
+Lottery_Scam,Wallet_Reward,WhatsApp,English,1,Education
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+Digital_Arrest,National_Security,Telegram,English,1,IT
+Echallan_Legitimate,Fastag Alert,SMS,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+Electricity_Legitimate,Maintenance_Alert,SMS,English,0,
+Echallan_Legitimate,OTP Alert,Email,English,0,
+Tax_Refund_Scam,Inflation_Check,Email,English,1,IT
+Tax_Refund_Scam,Underreported_Income,Email,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+Job_Scam,Product_Booster,Telegram,English,1,Education
+Echallan_Legitimate,Fastag Alert,Consumer Forum,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,Email,English,0,
+KYC_Suspension,OTP_Theft,Call,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,WhatsApp,English,0,
+Electricity_Scam,Service_Ending,Telegram,English,1,IT
+Echallan_Scam,Court_Summons,SMS,English,1,IT
+Tax_Refund_Scam,Urgent_Refund,SMS,English,1,IT
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Digital_Arrest_Legitimate,Passport_Status,Email,English,0,
+Electricity_Scam,MSEB_Spoof,Email,English,1,IT
+Job_Legitimate,Interview_Call,Company Career Page,English,0,
+Digital_Arrest,Hacking_Claim,WhatsApp,English,1,IT
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Lottery_Scam,Gift_Card,Call,English,1,Education
+Tax_Refund_Scam,Malware_Link,Email,English,1,IT
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Job_Legitimate,Interview_Call,Company Career Page,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,Email,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Lottery_Scam,Railways_Spoof,Telegram,English,1,Education
+KYC_Suspension,Security_Alert,WhatsApp,English,1,IT
+Electricity_Legitimate,Meter_Reading_Alert,App Notification,English,0,
+Digital_Arrest,NCB_Spoof,Call,English,1,IT
+Courier_Scam,Tracking_Link,Call,English,1,IT
+Electricity_Scam,SMS_Smishing,Email,English,1,IT
+Digital_Arrest,National_Security,WhatsApp,English,1,IT
+KYC_Legitimate,Debit Transaction,WhatsApp,English,0,
+Tax_Refund_Scam,Discrepancy,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,TRAI Help,English,0,
+Echallan_Scam,Blacklisted_Vehicle,Call,English,1,IT
+KYC_Suspension,Document_Rejection,Email,English,1,IT
+KYC_Suspension,Service_Limitation,SMS,English,1,IT
+Job_Scam,eBay_Task,WhatsApp,English,1,Education
+Job_Legitimate,Interview_Call,Email,English,0,
+KYC_Legitimate,Account Statement,SMS,English,0,
+Echallan_Scam,Signal_Jumping,SMS,English,1,IT
+Tax_Refund_Scam,Payment_Inaccurate,SMS,English,1,IT
+KYC_Suspension,Vishing_Script,SMS,English,1,IT
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+Job_Scam,Glassdoor_Spoof,SMS,English,1,Education
+Tax_Refund_Scam,Inflation_Check,SMS,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,App Notification,English,0,
+Echallan_Scam,Malware_Attachment,Email,English,1,IT
+Digital_Arrest,Social_Media_Crime,Call,English,1,IT
+Tax_Legitimate,Tax_Payment_Confirmation,SMS,English,0,
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Electricity_Scam,Disconnection_930,WhatsApp,English,1,IT
+Lottery_Scam,Flipkart_Spoof,WhatsApp,English,1,Education
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,WhatsApp,English,0,
+Echallan_Scam,Signal_Jumping,Email,English,1,IT
+Echallan_Scam,Mobile_Update,Email,English,1,IT
+Digital_Arrest,Initial_Hook,Call/IVR,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,WhatsApp,English,0,
+Electricity_Scam,Disconnection,Call,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,SBI Card,English,0,
+Electricity_Legitimate,Due_Date_Reminder,App Notification,English,0,
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Digital_Arrest,Customs_Fraud,Email,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Job_Legitimate,Application_Status,SMS,English,0,
+Courier_Scam,Failed_Delivery,SMS,English,1,IT
+Electricity_Scam,Spelling_Errors,SMS,English,1,IT
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Job_Legitimate,Recruiter_Action,App Notification,English,0,
+Electricity_Scam,WhatsApp_Update,Email,English,1,IT
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,Email,English,0,
+Digital_Arrest,ED_Spoof,Email,English,1,IT
+Lottery_Scam,Amazon_Pay,Telegram,English,1,Education
+KYC_Suspension,Verification,Email,English,1,IT
+Courier_Legitimate,Booking,SMS,English,0,
+Echallan_Scam,Signal_Jumping,SMS,English,1,IT
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Lottery_Scam,Cash_Prize,SMS,English,1,Education
+Electricity_Scam,System_Update,SMS,English,1,IT
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+Digital_Arrest_Legitimate,OTP_Alert,WhatsApp,English,0,
+Tax_Legitimate,General_Notification,Email,English,0,
+Digital_Arrest,Identity_Misuse,WhatsApp,English,1,IT
+Lottery_Scam,Amazon_Rewards,Telegram,English,1,Education
+Lottery_Legitimate,Flipkart_SuperCoins,Flipkart,English,0,
+Job_Scam,Movie_Review,Call,English,1,Education
+Courier_Scam,Return_Prevention,WhatsApp,English,1,IT
+Tax_Refund_Scam,Malware_Link,Email,English,1,IT
+Lottery_Scam,RBI_Clearance,Email,English,1,Education
+Tax_Refund_Scam,Unusual_Activity,Email,English,1,IT
+Job_Scam,Crypto_Payment,WhatsApp,English,1,Education
+Job_Legitimate,Application_Status,Company Career Page,English,0,
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+Digital_Arrest_Legitimate,OTP_Alert,SMS,English,0,
+Digital_Arrest_Legitimate,Document_Confirmation,WhatsApp,English,0,
+Tax_Refund_Scam,Pending_Credit,Call,English,1,IT
+KYC_Suspension,Temporary_Lock,Call,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,Email,English,0,
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Job_Scam,VIP_Task,Telegram,English,1,Education
+Echallan_Scam,APK_Malware,SMS,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Job_Legitimate,Interview_Call,App Notification,English,0,
+Electricity_Legitimate,General_Notification,WhatsApp,English,0,
+Job_Scam,Amazon_WFH,SMS,English,1,Education
+Tax_Refund_Scam,Discrepancy,Email,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Job_Scam,Glassdoor_Spoof,SMS,English,1,Education
+Courier_Scam,Identity_Verification,Telegram,English,1,IT
+Job_Scam,Survey_Task,SMS,English,1,Education
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Tax_Legitimate,GST_Registration,Email,English,0,
+Lottery_Scam,Snapdeal_Spoof,WhatsApp,English,1,Education
+Job_Legitimate,Job_Alert,App Notification,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,SMS,English,0,
+Job_Scam,Investment_Task,Email,English,1,Education
+Lottery_Scam,Snapdeal_Spoof,WhatsApp,English,1,Education
+Digital_Arrest,Total_Control,Document,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Consumer Forum,English,0,
+Courier_Scam,Prize_Delivery,SMS,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+KYC_Suspension,OTP_Theft,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Courier_Scam,Prize_Delivery,WhatsApp,English,1,IT
+Echallan_Scam,Court_Summons,SMS,English,1,IT
+Tax_Refund_Scam,Urgent_Refund,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+KYC_Suspension,Service_Limitation,Call,English,1,IT
+Lottery_Scam,Ecom_Reward,Email,English,1,Education
+Digital_Arrest,Police_Spoof,Call,English,1,IT
+KYC_Suspension,Service_Block,Telegram,English,1,IT
+Job_Legitimate,Interview_Call,Consumer Forum,English,0,
+Tax_Legitimate,OTP_Alert,Email,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,UIDAI Portal,English,0,
+Electricity_Scam,Service_Suspension,SMS,English,1,IT
+Echallan_Scam,RC_Suspension,SMS,English,1,IT
+KYC_Suspension,24hr_Threat,SMS,English,1,IT
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Job_Scam,Instagram_Task,SMS,English,1,Education
+Digital_Arrest,ED_Spoof,WhatsApp,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,SMS,English,0,
+Electricity_Scam,Billing_Update,Telegram,English,1,IT
+Electricity_Scam,SMS_Smishing,Email,English,1,IT
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Electricity_Scam,TNEB_Spoof,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+KYC_Suspension,PAN_Linking,WhatsApp,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Electricity_Legitimate,Power_Failure_Alert,Official Website,English,0,
+Job_Scam,Crypto_Payment,SMS,English,1,Education
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+Job_Legitimate,Job_Alert,SMS,English,0,
+Digital_Arrest,Terror_Funding,Telegram,English,1,IT
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Echallan_Scam,Overspeeding,WhatsApp,English,1,IT
+KYC_Legitimate,Balance Alert,SMS,English,0,
+Lottery_Scam,Handling_Fee,Call,English,1,Education
+Electricity_Scam,Executive_Call,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Electricity_Legitimate,Payment_Confirmation,WhatsApp,English,0,
+Job_Legitimate,Assessment_Alert,App Notification,English,0,
+Electricity_Scam,Urgent_Threat,Call,English,1,IT
+Echallan_Scam,RC_Suspension,Call,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Lottery_Scam,Walmart_Spoof,WhatsApp,English,1,Education
+KYC_Legitimate,OTP,WhatsApp,English,0,
+Lottery_Scam,Wallet_Reward,WhatsApp,English,1,Education
+Digital_Arrest_Legitimate,Document_Confirmation,SMS,English,0,
+Job_Scam,Profile_Match,SMS,English,1,Education
+Tax_Legitimate,GST_Registration,SMS,English,0,
+KYC_Suspension,Document_Rejection,WhatsApp,English,1,IT
+KYC_Legitimate,Credit Transaction,WhatsApp,English,0,
+Job_Legitimate,Interview_Status,SMS,English,0,
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Tax_Refund_Scam,Urgent_Refund,SMS,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,WhatsApp,English,0,
+Lottery_Scam,Snapdeal_Spoof,Email,English,1,Education
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Echallan_Scam,Malware_Attachment,WhatsApp,English,1,IT
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,SMS,English,0,
+Echallan_Legitimate,Fastag Alert,SMS,English,0,
+Echallan_Legitimate,Registration Renewal,Email,English,0,
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,Cybercrime Portal,English,0,
+Job_Scam,eBay_Task,Email,English,1,Education
+Job_Scam,Instagram_Task,SMS,English,1,Education
+Electricity_Scam,Bill_Not_Found,Email,English,1,IT
+Job_Scam,Glassdoor_Spoof,Telegram,English,1,Education
+Digital_Arrest,Trafficking_Claim,WhatsApp,English,1,IT
+Electricity_Legitimate,Due_Date_Reminder,App Notification,English,0,
+Lottery_Scam,Cashback,Telegram,English,1,Education
+Job_Legitimate,Job_Alert,SMS,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Courier_Scam,Customs_Fee,WhatsApp,English,1,IT
+Echallan_Scam,Lok_Adalat,WhatsApp,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+Courier_Scam,Address_Update,SMS,English,1,IT
+Job_Legitimate,Interview_Call,App Notification,English,0,
+KYC_Suspension,24hr_Threat,Email,English,1,IT
+Electricity_Scam,Disconnection_930,Telegram,English,1,IT
+Electricity_Legitimate,Disconnection_Notice,Email,English,0,
+Digital_Arrest,PAN_Link,WhatsApp,English,1,IT
+Echallan_Legitimate,E-Challan Notification,WhatsApp,English,0,
+Lottery_Scam,Cash_Prize,Call,English,1,Education
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Electricity_Legitimate,Due_Date_Reminder,Email,English,0,
+Job_Scam,Survey_Task,Email,English,1,Education
+Job_Legitimate,Recruiter_Action,Naukri Help,English,0,
+Job_Scam,eBay_Task,SMS,English,1,Education
+Lottery_Scam,Gadget_Prize,Call,English,1,Education
+Job_Scam,eBay_Task,SMS,English,1,Education
+Digital_Arrest,Police_Spoof,WhatsApp,English,1,IT
+Courier_Scam,Invalid_Address,SMS,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,Email,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,SMS,English,0,
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+KYC_Legitimate,OTP,App Notification,English,0,
+Echallan_Scam,Payment_Failed,Telegram,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,SMS,English,0,
+Digital_Arrest,ED_Spoof,Call,English,1,IT
+Job_Legitimate,Job_Alert,Email,English,0,
+KYC_Legitimate,Balance Alert,Email,English,0,
+Job_Scam,Training_Fee,Email,English,1,Education
+Courier_Scam,Expedite_Fee,Email,English,1,IT
+Lottery_Legitimate,Flipkart_SuperCoins,Flipkart,English,0,
+Tax_Refund_Scam,Inflation_Check,Telegram,English,1,IT
+Echallan_Legitimate,Fastag Alert,WhatsApp,English,0,
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+KYC_Suspension,Threat_Lock,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Electricity_Legitimate,Registration_Confirmation,Email,English,0,
+Job_Legitimate,Application_Status,App Notification,English,0,
+Echallan_Scam,Discount_Trap,Call,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,WhatsApp,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+KYC_Legitimate,Credit Transaction,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Courier_Scam,Emotional_Scam,Call,English,1,IT
+Courier_Scam,BlueDart_Spoof,WhatsApp,English,1,IT
+Electricity_Scam,SMS_Smishing,Telegram,English,1,IT
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+KYC_Legitimate,Debit Transaction,App Notification,English,0,
+KYC_Suspension,Mobile_Banking,Telegram,English,1,IT
+Tax_Legitimate,Refund_Notification,WhatsApp,English,0,
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,SMS,English,0,
+KYC_Suspension,Threat_Lock,Email,English,1,IT
+Tax_Refund_Scam,Tax_Credit,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Lottery_Scam,Travel_Prize,SMS,English,1,Education
+Digital_Arrest_Legitimate,Security_Alert,UIDAI Portal,English,0,
+Courier_Scam,India_Post,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Document_Confirmation,App Notification,English,0,
+Digital_Arrest,CBI_Spoof,SMS,English,1,IT
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Job_Legitimate,Recruiter_Action,App Notification,English,0,
+Courier_Scam,Verification,Telegram,English,1,IT
+Digital_Arrest,House_Arrest,Skype,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Job_Legitimate,Job_Recommendation,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Tax_Legitimate,General_Notification,Official Portal,English,0,
+Tax_Refund_Scam,Profile_Upgrade,Email,English,1,IT
+Echallan_Scam,Payment_Failed,Call,English,1,IT
+KYC_Legitimate,OTP,App Notification,English,0,
+KYC_Legitimate,Credit Transaction,SMS,English,0,
+Tax_Legitimate,Tax_Payment_Confirmation,Official Portal,English,0,
+Courier_Scam,Authority_Fee,WhatsApp,English,1,IT
+Echallan_Scam,Signal_Jumping,SMS,English,1,IT
+KYC_Suspension,SBI_Block,WhatsApp,English,1,IT
+KYC_Legitimate,OTP,Email,English,0,
+KYC_Legitimate,KYC Confirmation,Email,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,Official Portal,English,0,
+Tax_Legitimate,GST_Registration,SMS,English,0,
+Digital_Arrest,PAN_Link,SMS,English,1,IT
+Lottery_Legitimate,Credit_Card_Rewards,WhatsApp,English,0,
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Echallan_Legitimate,Registration Renewal,Official Portal,English,0,
+Echallan_Legitimate,E-Challan Notification,WhatsApp,English,0,
+Lottery_Scam,Handling_Fee,Call,English,1,Education
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Electricity_Scam,Verification_Call,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Tax_Refund_Scam,Pending_Credit,SMS,English,1,IT
+Electricity_Scam,SMS_Smishing,Telegram,English,1,IT
+Job_Legitimate,OTP_Alert,App Notification,English,0,
+Tax_Refund_Scam,Unusual_Activity,Telegram,English,1,IT
+Job_Scam,Crypto_Payment,SMS,English,1,Education
+KYC_Legitimate,KYC Confirmation,App Notification,English,0,
+Tax_Refund_Scam,Underreported_Income,Email,English,1,IT
+Lottery_Scam,Gadget_Prize,Email,English,1,Education
+Echallan_Legitimate,Fastag Alert,WhatsApp,English,0,
+Electricity_Legitimate,Maintenance_Alert,WhatsApp,English,0,
+Tax_Refund_Scam,Document_Verification,Telegram,English,1,IT
+Electricity_Scam,Bill_Not_Found,SMS,English,1,IT
+Echallan_Scam,Blacklisted_Vehicle,Email,English,1,IT
+Courier_Scam,Fake_Customs,SMS,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Echallan_Scam,Speed_Camera,SMS,English,1,IT
+Job_Scam,Social_Likes,Email,English,1,Education
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Lottery_Scam,Gadget_Prize,Email,English,1,Education
+Courier_Scam,Verification,Email,English,1,IT
+Job_Legitimate,Job_Alert,Foundit Help,English,0,
+Digital_Arrest_Legitimate,Service_Notification,Email,English,0,
+KYC_Suspension,PAN_Expiry,Telegram,English,1,IT
+Digital_Arrest,Passport_Cancel,WhatsApp,English,1,IT
+KYC_Suspension,Account_Suspension,WhatsApp,English,1,IT
+Electricity_Scam,Verification_Call,SMS,English,1,IT
+Job_Scam,Initial_Contact,Call,English,1,Education
+Tax_Refund_Scam,Pending_Credit,WhatsApp,English,1,IT
+KYC_Suspension,Verification,WhatsApp,English,1,IT
+Digital_Arrest,Passport_Cancel,Call,English,1,IT
+Job_Legitimate,OTP_Alert,SMS,English,0,
+Digital_Arrest_Legitimate,Service_Notification,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Electricity_Legitimate,Power_Failure_Alert,WhatsApp,English,0,
+Job_Legitimate,Job_Recommendation,App Notification,English,0,
+Echallan_Legitimate,Registration Renewal,App Notification,English,0,
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+KYC_Suspension,Service_Block,SMS,English,1,IT
+Courier_Scam,Festive_Fraud,WhatsApp,English,1,IT
+Lottery_Scam,Tax_Fee,WhatsApp,English,1,Education
+KYC_Suspension,24hr_Threat,Telegram,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,App Notification,English,0,
+Job_Scam,SEO_Boost,Telegram,English,1,Education
+KYC_Suspension,Temporary_Lock,WhatsApp,English,1,IT
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+Digital_Arrest,NCB_Spoof,SMS,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Courier_Scam,Authority_Fee,Email,English,1,IT
+Digital_Arrest,NCB_Spoof,WhatsApp Video,English,1,IT
+Tax_Refund_Scam,Refund_Approved,Call,English,1,IT
+Courier_Scam,Failed_Contact,SMS,English,1,IT
+Echallan_Scam,UPI_Payment,WhatsApp,English,1,IT
+Lottery_Scam,Snapdeal_Spoof,Call,English,1,Education
+Digital_Arrest,Fund_Audit,Email,English,1,IT
+Echallan_Legitimate,Fastag Alert,Consumer Forum,English,0,
+Lottery_Scam,Travel_Prize,SMS,English,1,Education
+Digital_Arrest,NIA_Spoof,Telegram,English,1,IT
+KYC_Legitimate,KYC Confirmation,Email,English,0,
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Echallan_Legitimate,E-Challan Notification,Email,English,0,
+Courier_Scam,Handling_Fee,SMS,English,1,IT
+KYC_Suspension,Mandatory_Update,Telegram,English,1,IT
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Courier_Scam,Festive_Fraud,Call,English,1,IT
+Lottery_Scam,Gift_Card,Call,English,1,Education
+Digital_Arrest,Customs_Fraud,Call,English,1,IT
+Electricity_Scam,Disconnection,SMS,English,1,IT
+Echallan_Legitimate,Fastag Alert,App Notification,English,0,
+KYC_Suspension,OTP_Theft,Email,English,1,IT
+Lottery_Scam,Amazon_Pay,Telegram,English,1,Education
+Electricity_Legitimate,Power_Failure_Alert,WhatsApp,English,0,
+Digital_Arrest_Legitimate,OTP_Alert,UIDAI Portal,English,0,
+Lottery_Scam,Gadget_Prize,SMS,English,1,Education
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+KYC_Suspension,Termination_Threat,Call,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,WhatsApp,English,0,
+Job_Legitimate,Interview_Call,SMS,English,0,
+Job_Scam,Glassdoor_Spoof,SMS,English,1,Education
+Echallan_Scam,Overspeeding,Email,English,1,IT
+Courier_Scam,Unclaimed_Package,SMS,English,1,IT
+Job_Scam,YouTube_Task,Email,English,1,Education
+Echallan_Legitimate,E-Challan Notification,Email,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,Email,English,0,
+Job_Legitimate,Job_Recommendation,SMS,English,0,
+Tax_Refund_Scam,Vishing_Threat,Telegram,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,PhonePe,English,0,
+Electricity_Legitimate,Payment_Confirmation,Email,English,0,
+Tax_Legitimate,TDS_Alert,SMS,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,ICICI Bank,English,0,
+Digital_Arrest_Legitimate,Service_Notification,TRAI Help,English,0,
+Job_Legitimate,Recruiter_Action,WhatsApp,English,0,
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Courier_Scam,Prize_Delivery,SMS,English,1,IT
+Digital_Arrest_Legitimate,Security_Alert,WhatsApp,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,Scribd Document,English,0,
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Courier_Scam,Fake_Customs,Email,English,1,IT
+Job_Scam,YouTube_Task,Email,English,1,Education
+Digital_Arrest_Legitimate,OTP_Alert,SMS,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,SBI Card,English,0,
+Electricity_Scam,Disconnection,Call,English,1,IT
+KYC_Suspension,24hr_Threat,SMS,English,1,IT
+Tax_Refund_Scam,Vishing_Threat,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Document_Confirmation,SMS,English,0,
+Electricity_Scam,Service_Ending,Email,English,1,IT
+Courier_Scam,Missed_Parcel,Call,English,1,IT
+Tax_Legitimate,Refund_Notification,Twitter/X Official,English,0,
+Echallan_Legitimate,Payment Confirmation,WhatsApp,English,0,
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Echallan_Scam,RC_Suspension,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Job_Legitimate,Job_Recommendation,SMS,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,App Notification,English,0,
+Tax_Refund_Scam,Tax_Credit,WhatsApp,English,1,IT
+Lottery_Scam,Amazon_Festive,WhatsApp,English,1,Education
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Digital_Arrest,Identity_Misuse,Call,English,1,IT
+Job_Scam,TikTok_Task,Telegram,English,1,Education
+Job_Legitimate,Job_Recommendation,Email,English,0,
+Lottery_Scam,Snapdeal_Spoof,WhatsApp,English,1,Education
+Courier_Scam,Ecom_Order,Call,English,1,IT
+Digital_Arrest,Social_Media_Crime,Telegram,English,1,IT
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Lottery_Scam,Snapdeal_Spoof,WhatsApp,English,1,Education
+Digital_Arrest,NCB_Spoof,SMS,English,1,IT
+Lottery_Scam,Gadget_Prize,Telegram,English,1,Education
+Tax_Refund_Scam,Vishing_Threat,Email,English,1,IT
+Lottery_Scam,Web_Winner,Browser,English,1,Education
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Courier_Scam,Expedite_Fee,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Electricity_Legitimate,Registration_Confirmation,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Security_Alert,Email,English,0,
+Tax_Refund_Scam,Unusual_Activity,SMS,English,1,IT
+Echallan_Scam,Helmet_Violation,Telegram,English,1,IT
+Echallan_Scam,Overspeeding,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Tax_Legitimate,OTP_Alert,WhatsApp,English,0,
+KYC_Legitimate,OTP,SMS,English,0,
+Electricity_Scam,Billing_Update,Email,English,1,IT
+Job_Scam,Emotional_Hook,SMS,English,1,Education
+Echallan_Legitimate,Fastag Alert,SMS,English,0,
+Job_Scam,YouTube_Task,SMS,English,1,Education
+Job_Legitimate,Job_Alert,Email,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,App Notification,English,0,
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+KYC_Suspension,24hr_Threat,WhatsApp,English,1,IT
+Digital_Arrest,NCB_Spoof,Telegram,English,1,IT
+Lottery_Scam,Gadget_Prize,Email,English,1,Education
+Echallan_Scam,Speed_Camera,Call,English,1,IT
+KYC_Legitimate,Account Statement,App Notification,English,0,
+Job_Scam,YouTube_Task,Telegram,English,1,Education
+Digital_Arrest_Legitimate,Security_Alert,WhatsApp,English,0,
+Echallan_Legitimate,Payment Confirmation,Official Portal,English,0,
+Courier_Scam,Festive_Fraud,SMS,English,1,IT
+Lottery_Scam,Tax_Fee,Email,English,1,Education
+KYC_Legitimate,KYC Confirmation,Email,English,0,
+Courier_Scam,Handling_Fee,Call,English,1,IT
+Lottery_Scam,Event_Lucky_Draw,Telegram,English,1,Education
+KYC_Legitimate,KYC Confirmation,WhatsApp,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Job_Legitimate,Recruiter_Action,SMS,English,0,
+KYC_Suspension,Account_Review,Email,English,1,IT
+Echallan_Scam,Discount_Trap,Telegram,English,1,IT
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Digital_Arrest,Police_Spoof,WhatsApp,English,1,IT
+KYC_Suspension,Temporary_Lock,Call,English,1,IT
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Lottery_Scam,RBI_Clearance,Email,English,1,Education
+Job_Scam,TikTok_Likes,WhatsApp,English,1,Education
+Echallan_Scam,APK_Malware,Email,English,1,IT
+Tax_Legitimate,GST_Registration,Email,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,WhatsApp,English,0,
+Electricity_Legitimate,Payment_Confirmation,Official Website,English,0,
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,Email,English,0,
+Lottery_Scam,Mobile_Lucky,SMS,English,1,Education
+Echallan_Legitimate,Payment Confirmation,App Notification,English,0,
+Job_Scam,SEO_Boost,Email,English,1,Education
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Courier_Scam,Missed_Parcel,Email,English,1,IT
+KYC_Suspension,Final_Notice,SMS,English,1,IT
+Echallan_Scam,Lok_Adalat,SMS,English,1,IT
+Digital_Arrest,Identity_Misuse,Email,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+KYC_Suspension,PAN_Linking,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,WhatsApp,English,0,
+KYC_Suspension,OTP_Theft,WhatsApp,English,1,IT
+Tax_Legitimate,Refund_Notification,Official Portal,English,0,
+Courier_Scam,Fake_Customs,SMS,English,1,IT
+Electricity_Scam,App_Download,SMS,English,1,IT
+Courier_Scam,Customs_Fee,Email,English,1,IT
+Electricity_Scam,MSEB_Spoof,Call,English,1,IT
+Tax_Refund_Scam,Underreported_Income,WhatsApp,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Echallan_Scam,Court_Summons,WhatsApp,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,Email,English,0,
+Tax_Refund_Scam,Filing_Error,SMS,English,1,IT
+Job_Legitimate,Job_Recommendation,SMS,English,0,
+Electricity_Scam,BESCOM_Spoof,Telegram,English,1,IT
+Electricity_Scam,Due_Update,SMS,English,1,IT
+Job_Legitimate,Application_Status,SMS,English,0,
+Digital_Arrest,Fund_Audit,WhatsApp,English,1,IT
+Electricity_Scam,Bill_Not_Found,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,App Notification,English,0,
+Lottery_Scam,Cashback,WhatsApp,English,1,Education
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Tax_Refund_Scam,Exemption_Offer,Telegram,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,App Notification,English,0,
+Job_Scam,TikTok_Likes,Call,English,1,Education
+Job_Scam,Amazon_WFH,Email,English,1,Education
+KYC_Legitimate,OTP,SMS,English,0,
+Tax_Refund_Scam,Payment_Inaccurate,WhatsApp,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Service_Notification,WhatsApp,English,0,
+Lottery_Scam,Bank_Verification,WhatsApp,English,1,Education
+Job_Legitimate,Job_Recommendation,App Notification,English,0,
+KYC_Legitimate,KYC Confirmation,Email,English,0,
+Echallan_Scam,Fine_Payment,Email,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,TRAI Help,English,0,
+KYC_Suspension,Limit_Increase,Call,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Electricity_Legitimate,Due_Date_Reminder,WhatsApp,English,0,
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Tax_Refund_Scam,Database_Failure,SMS,English,1,IT
+Courier_Scam,Fake_Customs,Call,English,1,IT
+Digital_Arrest_Legitimate,Document_Confirmation,WhatsApp,English,0,
+KYC_Suspension,Security_Alert,WhatsApp,English,1,IT
+Tax_Refund_Scam,Malware_Link,Telegram,English,1,IT
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Electricity_Scam,Service_Suspension,SMS,English,1,IT
+Courier_Scam,Shipping_Error,Email,English,1,IT
+Job_Legitimate,Recruiter_Action,SMS,English,0,
+KYC_Legitimate,Debit Transaction,WhatsApp,English,0,
+Tax_Legitimate,OTP_Alert,Official Portal,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,App Notification,English,0,
+Courier_Scam,Festive_Fraud,Call,English,1,IT
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Tax_Legitimate,OTP_Alert,WhatsApp,English,0,
+Courier_Scam,Customs_Fee,Telegram,English,1,IT
+Digital_Arrest,ED_Spoof,SMS,English,1,IT
+Job_Legitimate,Application_Status,App Notification,English,0,
+Digital_Arrest_Legitimate,Passport_Status,SMS,English,0,
+KYC_Legitimate,OTP,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Digital_Arrest,Identity_Misuse,Call,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Echallan_Scam,Signal_Jumping,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+KYC_Suspension,Account_Block,Email,English,1,IT
+Lottery_Legitimate,Amazon_Gift_Card,SMS,English,0,
+Job_Legitimate,Interview_Call,Company Career Page,English,0,
+Lottery_Scam,Tax_Fee,Call,English,1,Education
+Job_Legitimate,Assessment_Alert,Email,English,0,
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+KYC_Legitimate,KYC Confirmation,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Electricity_Scam,Disconnection,Email,English,1,IT
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+Digital_Arrest,PAN_Link,Skype,English,1,IT
+Tax_Refund_Scam,Tax_Credit,WhatsApp,English,1,IT
+Job_Scam,SEO_Boost,SMS,English,1,Education
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Courier_Scam,Failed_Contact,Telegram,English,1,IT
+Job_Scam,SEO_Boost,Telegram,English,1,Education
+Echallan_Legitimate,Fastag Alert,App Notification,English,0,
+Tax_Refund_Scam,Refund_Approved,SMS,English,1,IT
+KYC_Legitimate,Credit Transaction,Email,English,0,
+Echallan_Scam,License_Suspension,Telegram,English,1,IT
+Echallan_Scam,License_Suspension,Email,English,1,IT
+Job_Legitimate,Interview_Call,App Notification,English,0,
+Tax_Legitimate,GST_Return_Filing,Official Portal,English,0,
+Echallan_Scam,Court_Summons,SMS,English,1,IT
+KYC_Legitimate,Credit Transaction,SMS,English,0,
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+Tax_Legitimate,General_Notification,Email,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Tax_Legitimate,Tax_Payment_Confirmation,CA Forum,English,0,
+Job_Scam,TikTok_Likes,SMS,English,1,Education
+Tax_Refund_Scam,Bank_Update,Email,English,1,IT
+KYC_Legitimate,Balance Alert,SMS,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,SMS,English,0,
+Echallan_Legitimate,Payment Confirmation,Official Portal,English,0,
+Job_Scam,Training_Fee,Call,English,1,Education
+Courier_Scam,Seized_Package,Email,English,1,IT
+Job_Scam,Product_Booster,SMS,English,1,Education
+KYC_Legitimate,OTP,SMS,English,0,
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Job_Legitimate,Assessment_Alert,WhatsApp,English,0,
+Tax_Refund_Scam,Refund_Approved,Call,English,1,IT
+Job_Scam,Emotional_Hook,Call,English,1,Education
+Electricity_Scam,Phishing_Link,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,WhatsApp,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,SMS,English,0,
+Echallan_Scam,Signal_Jumping,Email,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,Email,English,0,
+Tax_Legitimate,OTP_Alert,App Notification,English,0,
+Job_Legitimate,Interview_Status,WhatsApp,English,0,
+KYC_Suspension,PAN_Expiry,Telegram,English,1,IT
+Tax_Legitimate,OTP_Alert,WhatsApp,English,0,
+Tax_Refund_Scam,Filing_Error,SMS,English,1,IT
+Courier_Legitimate,Order Update,SMS,English,0,
+Job_Legitimate,Application_Status,App Notification,English,0,
+Job_Legitimate,Job_Recommendation,WhatsApp,English,0,
+Echallan_Scam,RC_Suspension,SMS,English,1,IT
+Tax_Refund_Scam,Discrepancy,SMS,English,1,IT
+Courier_Scam,Ecom_Order,Email,English,1,IT
+Tax_Legitimate,Account_Security,SMS,English,0,
+Echallan_Scam,Payment_Failed,Telegram,English,1,IT
+Job_Scam,eBay_Task,Telegram,English,1,Education
+Electricity_Scam,Receipt_Verification,SMS,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,Email,English,0,
+KYC_Legitimate,Account Statement,App Notification,English,0,
+Electricity_Scam,Service_Ending,Email,English,1,IT
+Tax_Refund_Scam,Pending_Credit,Email,English,1,IT
+Lottery_Scam,Quiz_Winner,WhatsApp,English,1,Education
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+KYC_Legitimate,KYC Confirmation,App Notification,English,0,
+Echallan_Scam,Registration_Update,WhatsApp,English,1,IT
+Echallan_Scam,Lok_Adalat,WhatsApp,English,1,IT
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+KYC_Suspension,Account_Block,Email,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Lottery_Scam,Wallet_Reward,SMS,English,1,Education
+Echallan_Legitimate,Fastag Alert,App Notification,English,0,
+KYC_Legitimate,Debit Transaction,Email,English,0,
+Echallan_Legitimate,Fastag Alert,App Notification,English,0,
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Electricity_Legitimate,Due_Date_Reminder,SMS,English,0,
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+Lottery_Scam,Railways_Spoof,WhatsApp,English,1,Education
+Tax_Legitimate,ITR_Processing_Alert,SMS,English,0,
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Job_Legitimate,Interview_Call,App Notification,English,0,
+KYC_Legitimate,Credit Transaction,Email,English,0,
+Job_Scam,eBay_Task,SMS,English,1,Education
+Electricity_Legitimate,Due_Date_Reminder,SMS,English,0,
+Echallan_Scam,Court_Summons,WhatsApp,English,1,IT
+Electricity_Legitimate,Maintenance_Alert,Official Website,English,0,
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+KYC_Legitimate,OTP,App Notification,English,0,
+Echallan_Legitimate,Payment Confirmation,SMS,English,0,
+KYC_Suspension,Security_Alert,Telegram,English,1,IT
+Tax_Refund_Scam,Pending_Credit,Telegram,English,1,IT
+Lottery_Scam,RBI_Clearance,WhatsApp,English,1,Education
+Tax_Legitimate,ITR_Processing_Alert,SMS,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,SMS,English,0,
+Lottery_Scam,Snapdeal_Spoof,Call,English,1,Education
+Job_Scam,Interview_Pass,SMS,English,1,Education
+Job_Legitimate,OTP_Alert,Email,English,0,
+Electricity_Scam,Bill_Specific,SMS,English,1,IT
+Electricity_Legitimate,Registration_Confirmation,WhatsApp,English,0,
+Courier_Scam,Return_Prevention,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,Passport Seva,English,0,
+Tax_Legitimate,OTP_Alert,WhatsApp,English,0,
+Tax_Refund_Scam,Investigation,Call,English,1,IT
+Electricity_Scam,App_Download,WhatsApp,English,1,IT
+Echallan_Legitimate,Registration Renewal,Official Portal,English,0,
+Digital_Arrest_Legitimate,Passport_Status,Email,English,0,
+Courier_Scam,Shipping_Error,Call,English,1,IT
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Courier_Scam,Invalid_Address,SMS,English,1,IT
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Echallan_Scam,Multiple_Fines,Email,English,1,IT
+KYC_Suspension,Verification,WhatsApp,English,1,IT
+Echallan_Scam,Discount_Trap,Call,English,1,IT
+Tax_Refund_Scam,Tax_Credit,SMS,English,1,IT
+Electricity_Legitimate,Meter_Reading_Alert,Official Website,English,0,
+Courier_Scam,Return_Prevention,WhatsApp,English,1,IT
+Digital_Arrest,Customs_Fraud,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Job_Legitimate,Job_Alert,Company Career Page,English,0,
+Digital_Arrest,Fine_Payment,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,Email,English,0,
+Lottery_Scam,Snapdeal_Spoof,Telegram,English,1,Education
+Job_Scam,YouTube_Task,Call,English,1,Education
+Job_Legitimate,Interview_Status,Email,English,0,
+Electricity_Legitimate,Registration_Confirmation,Official Website,English,0,
+Electricity_Legitimate,Payment_Confirmation,WhatsApp,English,0,
+Tax_Refund_Scam,Profile_Upgrade,WhatsApp,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Job_Legitimate,Job_Recommendation,SMS,English,0,
+Job_Scam,Initial_Contact,Call,English,1,Education
+Job_Scam,Glassdoor_Spoof,Email,English,1,Education
+Digital_Arrest_Legitimate,Security_Alert,Email,English,0,
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Job_Scam,Initial_Contact,Telegram,English,1,Education
+Echallan_Scam,Fine_Alert,WhatsApp,English,1,IT
+Echallan_Scam,Signal_Jumping,Email,English,1,IT
+Echallan_Scam,Overspeeding,SMS,English,1,IT
+Job_Scam,Voucher_Hook,WhatsApp,English,1,Education
+Echallan_Scam,UPI_Payment,WhatsApp,English,1,IT
+Job_Legitimate,Job_Alert,WhatsApp,English,0,
+Echallan_Scam,Due_Date,Call,English,1,IT
+Job_Scam,Social_Likes,WhatsApp,English,1,Education
+Courier_Scam,Festive_Fraud,WhatsApp,English,1,IT
+Tax_Refund_Scam,Pending_Credit,Call,English,1,IT
+Lottery_Scam,Gift_Card,SMS,English,1,Education
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Job_Scam,Training_Fee,SMS,English,1,Education
+Digital_Arrest,Terror_Funding,Telegram,English,1,IT
+KYC_Legitimate,Account Statement,SMS,English,0,
+Courier_Scam,India_Post,Email,English,1,IT
+Digital_Arrest,Narcotics_Claim,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Tax_Refund_Scam,GST_Suspension,Call,English,1,IT
+Courier_Scam,Authority_Fee,Call,English,1,IT
+Echallan_Legitimate,Fastag Alert,SMS,English,0,
+Job_Scam,Survey_Task,Email,English,1,Education
+Digital_Arrest,Customs_Fraud,Email,English,1,IT
+Courier_Legitimate,Tracking Alert,WhatsApp,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,SMS,English,0,
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Lottery_Legitimate,PhonePe_Cashback,PhonePe,English,0,
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+Courier_Scam,Emotional_Scam,SMS,English,1,IT
+Digital_Arrest,Narcotics_Claim,Call,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Tax_Refund_Scam,Vishing_Threat,Call,English,1,IT
+Digital_Arrest_Legitimate,OTP_Alert,WhatsApp,English,0,
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Electricity_Scam,Disconnection_830,WhatsApp,English,1,IT
+KYC_Legitimate,OTP,WhatsApp,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Digital_Arrest,Social_Media_Crime,Email,English,1,IT
+Echallan_Scam,Fine_Payment,SMS,English,1,IT
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Electricity_Legitimate,Power_Failure_Alert,Official Website,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,UIDAI Portal,English,0,
+Lottery_Scam,Flipkart_Spoof,Email,English,1,Education
+KYC_Suspension,SBI_YONO,Email,English,1,IT
+Lottery_Legitimate,Flipkart_SuperCoins,WhatsApp,English,0,
+Courier_Scam,Failed_Contact,WhatsApp,English,1,IT
+Lottery_Scam,KBC_Draw,Telegram,English,1,Education
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+KYC_Suspension,PAN_Linking,SMS,English,1,IT
+Digital_Arrest,Trafficking_Claim,WhatsApp,English,1,IT
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+Digital_Arrest_Legitimate,OTP_Alert,App Notification,English,0,
+Tax_Refund_Scam,Pending_Refund,SMS,English,1,IT
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Lottery_Scam,Gift_Card,Call,English,1,Education
+KYC_Suspension,Service_Block,WhatsApp,English,1,IT
+Electricity_Scam,System_Update,Telegram,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,Email,English,0,
+Tax_Legitimate,General_Notification,SMS,English,0,
+Job_Scam,YouTube_Task,Email,English,1,Education
+Echallan_Scam,Fine_Alert,Email,English,1,IT
+Digital_Arrest,Threat_Family,Email,English,1,IT
+KYC_Legitimate,OTP,SMS,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Tax_Legitimate,GST_Registration,App Notification,English,0,
+KYC_Suspension,Final_Notice,Email,English,1,IT
+Job_Legitimate,Recruiter_Action,WhatsApp,English,0,
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Job_Legitimate,Application_Status,SMS,English,0,
+Job_Legitimate,OTP_Alert,Email,English,0,
+Lottery_Scam,Quiz_Winner,Telegram,English,1,Education
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+Tax_Legitimate,General_Notification,App Notification,English,0,
+KYC_Suspension,Verification,WhatsApp,English,1,IT
+KYC_Legitimate,Credit Transaction,Email,English,0,
+Electricity_Scam,Receipt_Verification,SMS,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,SMS,English,0,
+Electricity_Scam,Disconnection_830,SMS,English,1,IT
+Echallan_Scam,License_Cancel,Telegram,English,1,IT
+Electricity_Scam,Due_Update,Call,English,1,IT
+Digital_Arrest,Threat_Family,Telegram,English,1,IT
+Courier_Scam,India_Post,Call,English,1,IT
+Tax_Refund_Scam,Discrepancy,WhatsApp,English,1,IT
+Courier_Scam,Tracking_Link,WhatsApp,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Tax_Legitimate,OTP_Alert,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Echallan_Scam,License_Cancel,Call,English,1,IT
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Courier_Scam,Ecom_Order,Call,English,1,IT
+Lottery_Scam,Handling_Fee,SMS,English,1,Education
+Lottery_Legitimate,Flipkart_SuperCoins,WhatsApp,English,0,
+Echallan_Scam,Overspeeding,Email,English,1,IT
+Tax_Legitimate,OTP_Alert,App Notification,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Courier_Legitimate,Order Update,App Notification,English,0,
+Digital_Arrest_Legitimate,Security_Alert,App Notification,English,0,
+Job_Legitimate,Job_Alert,WhatsApp,English,0,
+Courier_Scam,Expedite_Fee,SMS,English,1,IT
+Lottery_Scam,Travel_Prize,Call,English,1,Education
+Lottery_Legitimate,Paytm_Wallet_Cashback,WhatsApp,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+KYC_Legitimate,OTP,App Notification,English,0,
+Lottery_Scam,Amazon_Rewards,Email,English,1,Education
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Tax_Legitimate,Refund_Notification,Email,English,0,
+KYC_Suspension,Threat_Lock,Email,English,1,IT
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Echallan_Scam,Helmet_Violation,WhatsApp,English,1,IT
+Tax_Legitimate,GST_Registration,SMS,English,0,
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Digital_Arrest,Terror_Funding,Telegram,English,1,IT
+KYC_Suspension,Mobile_Banking,WhatsApp,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Job_Legitimate,Job_Recommendation,WhatsApp,English,0,
+Tax_Refund_Scam,Document_Verification,Email,English,1,IT
+Job_Legitimate,Application_Status,SMS,English,0,
+Echallan_Legitimate,E-Challan Notification,Official Portal,English,0,
+Lottery_Scam,Quiz_Winner,WhatsApp,English,1,Education
+KYC_Legitimate,Account Statement,WhatsApp,English,0,
+Echallan_Scam,Fine_Payment,Telegram,English,1,IT
+Electricity_Scam,Fake_Link,Telegram,English,1,IT
+Job_Legitimate,Job_Alert,App Notification,English,0,
+KYC_Legitimate,Debit Transaction,WhatsApp,English,0,
+Echallan_Scam,Parivahan_Spoof,SMS,English,1,IT
+Lottery_Scam,RBI_Clearance,Telegram,English,1,Education
+Tax_Legitimate,ITR_Processing_Alert,WhatsApp,English,0,
+Electricity_Scam,Bill_Not_Found,Call,English,1,IT
+Digital_Arrest,Fake_Warrant,Telegram,English,1,IT
+Courier_Scam,Fake_Customs,SMS,English,1,IT
+Tax_Legitimate,GST_Return_Filing,Email,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,App Notification,English,0,
+Tax_Refund_Scam,Database_Failure,Call,English,1,IT
+Job_Scam,Social_Likes,Email,English,1,Education
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Job_Scam,TikTok_Task,Call,English,1,Education
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+Digital_Arrest_Legitimate,Vaccination_Update,Email,English,0,
+KYC_Legitimate,KYC Confirmation,WhatsApp,English,0,
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+KYC_Suspension,Account_Block,SMS,English,1,IT
+Courier_Scam,Return_Prevention,SMS,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Courier_Scam,India_Post,Telegram,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,Email,English,0,
+Courier_Scam,Return_Prevention,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Digital_Arrest,CBI_Spoof,Telegram,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,Email,English,0,
+Electricity_Legitimate,Disconnection_Notice,Email,English,0,
+Job_Legitimate,Assessment_Alert,Company Career Page,English,0,
+Tax_Legitimate,Refund_Notification,SMS,English,0,
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+Electricity_Scam,Disconnection_830,Email,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Tax_Refund_Scam,APK_Malware,Email,English,1,IT
+Tax_Refund_Scam,Refund_Approved,SMS,English,1,IT
+Job_Legitimate,Job_Recommendation,Naukri Help,English,0,
+Job_Legitimate,Job_Alert,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,Email,English,0,
+Job_Legitimate,Recruiter_Action,App Notification,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,Email,English,0,
+Digital_Arrest,Money_Laundering,Call,English,1,IT
+Electricity_Scam,Fake_Link,Telegram,English,1,IT
+Lottery_Scam,Gift_Card,Telegram,English,1,Education
+Tax_Refund_Scam,Unusual_Activity,Call,English,1,IT
+Job_Scam,Google_Review,SMS,English,1,Education
+KYC_Suspension,PAN_Linking,WhatsApp,English,1,IT
+KYC_Suspension,Limit_Increase,WhatsApp,English,1,IT
+KYC_Legitimate,KYC Confirmation,App Notification,English,0,
+Electricity_Scam,Service_Suspension,SMS,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,SMS,English,0,
+Echallan_Scam,Helmet_Violation,WhatsApp,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Tax_Refund_Scam,APK_Malware,SMS,English,1,IT
+Electricity_Scam,Disconnection_Brents,Telegram,English,1,IT
+Job_Scam,Investment_Task,SMS,English,1,Education
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Courier_Scam,International_Shipment,SMS,English,1,IT
+Echallan_Scam,Parivahan_Spoof,SMS,English,1,IT
+Job_Legitimate,Interview_Call,SMS,English,0,
+Job_Scam,Profile_Match,SMS,English,1,Education
+Tax_Refund_Scam,Unusual_Activity,Email,English,1,IT
+Tax_Legitimate,General_Notification,Email,English,0,
+Courier_Scam,Ecom_Order,WhatsApp,English,1,IT
+Electricity_Scam,Service_Ending,SMS,English,1,IT
+Courier_Scam,Tracking_Link,Telegram,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,Email,English,0,
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Job_Legitimate,Application_Status,App Notification,English,0,
+KYC_Legitimate,Credit Transaction,WhatsApp,English,0,
+Courier_Scam,Shipping_Error,SMS,English,1,IT
+Lottery_Scam,Point_Redemption,Email,English,1,Education
+Digital_Arrest,NIA_Spoof,Call,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Job_Legitimate,Interview_Call,App Notification,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+KYC_Suspension,SBI_Block,Telegram,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,Email,English,0,
+Job_Scam,VIP_Task,Call,English,1,Education
+KYC_Suspension,Account_Hold,Email,English,1,IT
+KYC_Legitimate,OTP,SMS,English,0,
+Lottery_Scam,Tax_Fee,Email,English,1,Education
+Job_Scam,Glassdoor_Spoof,WhatsApp,English,1,Education
+Tax_Refund_Scam,Unusual_Activity,SMS,English,1,IT
+KYC_Suspension,India_Post_KYC,Telegram,English,1,IT
+Electricity_Scam,Urgent_Threat,Email,English,1,IT
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Digital_Arrest,Fund_Audit,Call,English,1,IT
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Lottery_Scam,Wallet_Reward,Email,English,1,Education
+Digital_Arrest,Customs_Fraud,SMS,English,1,IT
+KYC_Legitimate,Credit Transaction,Email,English,0,
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,Official Website,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Electricity_Scam,WhatsApp_Update,SMS,English,1,IT
+Job_Scam,Amazon_WFH,SMS,English,1,Education
+Tax_Refund_Scam,Exemption_Offer,SMS,English,1,IT
+KYC_Legitimate,Balance Alert,WhatsApp,English,0,
+Electricity_Scam,Token_Payment,SMS,English,1,IT
+Electricity_Scam,SMS_Smishing,Telegram,English,1,IT
+KYC_Suspension,Document_Rejection,WhatsApp,English,1,IT
+Electricity_Scam,SMS_Smishing,SMS,English,1,IT
+Lottery_Legitimate,Credit_Card_Rewards,App Notification,English,0,
+Job_Legitimate,Job_Recommendation,App Notification,English,0,
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Digital_Arrest,PAN_Link,SMS,English,1,IT
+Job_Legitimate,Assessment_Alert,SMS,English,0,
+Echallan_Scam,Fine_Alert,Call,English,1,IT
+Tax_Refund_Scam,Evasion_Alert,SMS,English,1,IT
+Lottery_Scam,Amazon_Pay,SMS,English,1,Education
+Tax_Refund_Scam,Vishing_Threat,WhatsApp,English,1,IT
+Echallan_Scam,License_Suspension,Call,English,1,IT
+Lottery_Scam,Point_Redemption,SMS,English,1,Education
+KYC_Suspension,Account_Hold,WhatsApp,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Courier_Scam,Handling_Fee,Call,English,1,IT
+Digital_Arrest_Legitimate,Security_Alert,WhatsApp,English,0,
+Echallan_Scam,License_Suspension,SMS,English,1,IT
+Courier_Scam,Storage_Fee,SMS,English,1,IT
+Job_Legitimate,Interview_Call,Company Career Page,English,0,
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Tax_Refund_Scam,Payment_Inaccurate,WhatsApp,English,1,IT
+Echallan_Scam,Overspeeding,Call,English,1,IT
+Tax_Legitimate,Account_Security,WhatsApp,English,0,
+Electricity_Scam,Phishing_Link,SMS,English,1,IT
+Echallan_Legitimate,E-Challan Notification,Email,English,0,
+Courier_Scam,India_Post,WhatsApp,English,1,IT
+Job_Legitimate,Recruiter_Action,WhatsApp,English,0,
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Electricity_Legitimate,General_Notification,WhatsApp,English,0,
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Digital_Arrest_Legitimate,Passport_Status,WhatsApp,English,0,
+Electricity_Legitimate,Maintenance_Alert,SMS,English,0,
+Digital_Arrest,NIA_Spoof,Email,English,1,IT
+Courier_Scam,Ecom_Order,SMS,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+Digital_Arrest_Legitimate,OTP_Alert,SMS,English,0,
+Digital_Arrest_Legitimate,OTP_Alert,SMS,English,0,
+Echallan_Scam,Signal_Jumping,Call,English,1,IT
+Echallan_Scam,License_Suspension,Telegram,English,1,IT
+Digital_Arrest,Hacking_Claim,SMS,English,1,IT
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+Lottery_Scam,Tax_Fee,Call,English,1,Education
+Tax_Refund_Scam,Pending_Credit,Telegram,English,1,IT
+Electricity_Scam,Phishing_Link,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,Email,English,0,
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Courier_Legitimate,Order Update,Email,English,0,
+Job_Scam,Movie_Review,Call,English,1,Education
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Courier_Scam,Festive_Fraud,Email,English,1,IT
+Tax_Refund_Scam,Pending_Credit,Email,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Electricity_Scam,Disconnection,Telegram,English,1,IT
+Tax_Legitimate,OTP_Alert,WhatsApp,English,0,
+Job_Scam,YouTube_Task,SMS,English,1,Education
+Echallan_Legitimate,Payment Confirmation,Email,English,0,
+KYC_Legitimate,Credit Transaction,WhatsApp,English,0,
+Electricity_Legitimate,Registration_Confirmation,Email,English,0,
+Electricity_Legitimate,Disconnection_Notice,WhatsApp,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Courier_Scam,Failed_Delivery,Telegram,English,1,IT
+KYC_Legitimate,UPI Confirmation,Email,English,0,
+Electricity_Scam,Disconnection,Call,English,1,IT
+Echallan_Scam,Multiple_Fines,Call,English,1,IT
+Lottery_Scam,Ecom_Reward,Telegram,English,1,Education
+Digital_Arrest,Hacking_Claim,SMS,English,1,IT
+Echallan_Scam,License_Cancel,WhatsApp,English,1,IT
+KYC_Legitimate,Credit Transaction,Email,English,0,
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Digital_Arrest,NIA_Spoof,SMS,English,1,IT
+Digital_Arrest_Legitimate,OTP_Alert,Email,English,0,
+Lottery_Scam,Wallet_Reward,Telegram,English,1,Education
+Echallan_Scam,Speed_Camera,SMS,English,1,IT
+Lottery_Scam,RBI_Clearance,Email,English,1,Education
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+Job_Scam,Social_Likes,Email,English,1,Education
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Courier_Scam,Expedite_Fee,Email,English,1,IT
+Tax_Refund_Scam,Inflation_Check,Telegram,English,1,IT
+Digital_Arrest,Customs_Fraud,Telegram,English,1,IT
+Tax_Legitimate,OTP_Alert,SMS,English,0,
+Echallan_Legitimate,Payment Confirmation,SMS,English,0,
+Job_Legitimate,Application_Status,Email,English,0,
+KYC_Suspension,SBI_Block,Telegram,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+Tax_Refund_Scam,Pending_Refund,SMS,English,1,IT
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Electricity_Legitimate,General_Notification,App Notification,English,0,
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+Electricity_Scam,Disconnection_930,Call,English,1,IT
+Job_Scam,Survey_Task,WhatsApp,English,1,Education
+Digital_Arrest,Isolation,Telegram,English,1,IT
+Digital_Arrest,Virtual_Court,WhatsApp,English,1,IT
+Digital_Arrest,Interrogation,Telegram,English,1,IT
+Electricity_Scam,Disconnection_930,Email,English,1,IT
+Job_Legitimate,Job_Alert,App Notification,English,0,
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Electricity_Scam,Smart_Meter,SMS,English,1,IT
+Echallan_Legitimate,Fastag Alert,WhatsApp,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,WhatsApp,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,Paytm,English,0,
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Digital_Arrest,Identity_Misuse,Email,English,1,IT
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Echallan_Legitimate,Payment Confirmation,App Notification,English,0,
+Job_Legitimate,Application_Status,SMS,English,0,
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+KYC_Legitimate,Account Statement,Email,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,App Notification,English,0,
+Digital_Arrest_Legitimate,Security_Alert,Email,English,0,
+Echallan_Legitimate,Payment Confirmation,Email,English,0,
+Courier_Scam,Authority_Fee,SMS,English,1,IT
+Job_Scam,SEO_Boost,WhatsApp,English,1,Education
+Tax_Refund_Scam,Malware_Link,Call,English,1,IT
+Echallan_Scam,Signal_Jumping,Telegram,English,1,IT
+Electricity_Scam,Disconnection_830,SMS,English,1,IT
+Courier_Scam,Prize_Delivery,WhatsApp,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Digital_Arrest,Terror_Funding,Email,English,1,IT
+Tax_Refund_Scam,IRS_Spoof,Call,English,1,IT
+Lottery_Legitimate,Paytm_UPI_Reward,SMS,English,0,
+Job_Legitimate,OTP_Alert,App Notification,English,0,
+Echallan_Scam,Lok_Adalat,Email,English,1,IT
+Echallan_Scam,Mobile_Update,WhatsApp,English,1,IT
+Tax_Legitimate,Tax_Payment_Confirmation,WhatsApp,English,0,
+Echallan_Scam,Fine_Payment,SMS,English,1,IT
+Tax_Legitimate,GST_Return_Filing,Email,English,0,
+Lottery_Scam,Gadget_Prize,Call,English,1,Education
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,App Notification,English,0,
+Tax_Refund_Scam,GST_Suspension,WhatsApp,English,1,IT
+Tax_Refund_Scam,Malware_Link,SMS,English,1,IT
+Digital_Arrest_Legitimate,Vaccination_Update,Email,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Job_Scam,Investment_Task,Telegram,English,1,Education
+Tax_Refund_Scam,IRS_Spoof,Telegram,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Electricity_Legitimate,Maintenance_Alert,SMS,English,0,
+Courier_Scam,Emotional_Scam,WhatsApp,English,1,IT
+Lottery_Scam,Ecom_Reward,Call,English,1,Education
+KYC_Legitimate,Balance Alert,Email,English,0,
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Tax_Refund_Scam,Evasion_Alert,SMS,English,1,IT
+Digital_Arrest,NIA_Spoof,Call,English,1,IT
+Tax_Legitimate,Refund_Notification,SMS,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+KYC_Suspension,Service_Block,WhatsApp,English,1,IT
+Job_Scam,VIP_Task,SMS,English,1,Education
+KYC_Suspension,Service_Block,Email,English,1,IT
+Electricity_Legitimate,Meter_Reading_Alert,WhatsApp,English,0,
+Lottery_Scam,Flipkart_Spoof,WhatsApp,English,1,Education
+Lottery_Legitimate,Amazon_Pay_Cashback,App Notification,English,0,
+Echallan_Scam,Court_Escalation,SMS,English,1,IT
+Digital_Arrest_Legitimate,Document_Confirmation,WhatsApp,English,0,
+KYC_Suspension,PAN_Expiry,Call,English,1,IT
+Tax_Legitimate,OTP_Alert,SMS,English,0,
+Lottery_Scam,RBI_Clearance,Email,English,1,Education
+Echallan_Scam,Signal_Jumping,SMS,English,1,IT
+Job_Scam,Survey_Task,Call,English,1,Education
+Echallan_Scam,Fine_Alert,Telegram,English,1,IT
+KYC_Legitimate,KYC Confirmation,Email,English,0,
+Digital_Arrest_Legitimate,OTP_Alert,WhatsApp,English,0,
+Digital_Arrest,Threat_Family,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Tax_Refund_Scam,Penalty_Threat,WhatsApp,English,1,IT
+Job_Legitimate,Interview_Call,App Notification,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,App Notification,English,0,
+Lottery_Scam,Snapdeal_Spoof,WhatsApp,English,1,Education
+Digital_Arrest,Threat_Family,Call,English,1,IT
+Electricity_Legitimate,General_Notification,WhatsApp,English,0,
+Tax_Refund_Scam,Unusual_Activity,SMS,English,1,IT
+Electricity_Legitimate,Due_Date_Reminder,Email,English,0,
+Tax_Legitimate,OTP_Alert,Official Portal,English,0,
+Echallan_Scam,Court_Summons,SMS,English,1,IT
+Echallan_Scam,Payment_Failed,WhatsApp,English,1,IT
+KYC_Legitimate,OTP,WhatsApp,English,0,
+Courier_Scam,Identity_Verification,Email,English,1,IT
+Electricity_Legitimate,Due_Date_Reminder,SMS,English,0,
+Job_Scam,Trust_Building,WhatsApp,English,1,Education
+Digital_Arrest,Money_Laundering,SMS,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Electricity_Scam,Bill_Specific,Call,English,1,IT
+Digital_Arrest,Fine_Payment,Call,English,1,IT
+Courier_Scam,Failed_Delivery,SMS,English,1,IT
+Job_Legitimate,Recruiter_Action,WhatsApp,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+Electricity_Legitimate,General_Notification,WhatsApp,English,0,
+Lottery_Scam,Flipkart_Spoof,WhatsApp,English,1,Education
+Electricity_Scam,MSEB_Spoof,SMS,English,1,IT
+Job_Scam,Bonus_Event,Telegram,English,1,Education
+Job_Legitimate,Job_Alert,Naukri Help,English,0,
+Echallan_Legitimate,Payment Confirmation,SMS,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,SMS,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Tax_Legitimate,General_Notification,Official Portal,English,0,
+Electricity_Scam,Urgent_Contact,Email,English,1,IT
+Job_Legitimate,Application_Status,SMS,English,0,
+Electricity_Scam,Bill_Not_Found,SMS,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+KYC_Suspension,Service_Limitation,Call,English,1,IT
+Tax_Legitimate,General_Notification,Email,English,0,
+KYC_Suspension,Mobile_Banking,Email,English,1,IT
+Tax_Refund_Scam,Urgent_Refund,WhatsApp,English,1,IT
+Electricity_Scam,Spelling_Errors,SMS,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,App Notification,English,0,
+Lottery_Scam,Mobile_Lucky,Email,English,1,Education
+Lottery_Scam,Survey_Winner,WhatsApp,English,1,Education
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Electricity_Scam,Disconnection_Brents,SMS,English,1,IT
+Echallan_Scam,Malware_Attachment,Call,English,1,IT
+Lottery_Scam,Quiz_Winner,SMS,English,1,Education
+Job_Legitimate,Application_Status,SMS,English,0,
+Echallan_Legitimate,OTP Alert,Official Portal,English,0,
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Electricity_Legitimate,General_Notification,Email,English,0,
+Tax_Refund_Scam,KYC_Pending,Email,English,1,IT
+Digital_Arrest,Money_Laundering,Call,English,1,IT
+Courier_Scam,Prize_Delivery,Call,English,1,IT
+Digital_Arrest_Legitimate,Vaccination_Update,Email,English,0,
+KYC_Suspension,Temporary_Lock,Email,English,1,IT
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Echallan_Legitimate,Fastag Alert,Official Portal,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,Official Website,English,0,
+Job_Legitimate,Job_Recommendation,SMS,English,0,
+Lottery_Scam,Travel_Prize,Call,English,1,Education
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Tax_Refund_Scam,Malware_Link,Telegram,English,1,IT
+Electricity_Scam,SMS_Smishing,Call,English,1,IT
+Tax_Legitimate,GST_Registration,Official Portal,English,0,
+Job_Scam,Bonus_Event,Email,English,1,Education
+Digital_Arrest,Interrogation,SMS,English,1,IT
+Echallan_Scam,Overspeeding,SMS,English,1,IT
+Echallan_Legitimate,Payment Confirmation,Email,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,Email,English,0,
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+Echallan_Scam,Helmet_Violation,Call,English,1,IT
+Job_Scam,Profile_Match,Telegram,English,1,Education
+Job_Scam,Instagram_Task,WhatsApp,English,1,Education
+KYC_Suspension,Account_Hold,Call,English,1,IT
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+Echallan_Scam,Overspeeding,Email,English,1,IT
+Digital_Arrest,Fake_Warrant,Email,English,1,IT
+Echallan_Scam,License_Cancel,SMS,English,1,IT
+KYC_Legitimate,OTP,App Notification,English,0,
+Echallan_Scam,APK_Malware,WhatsApp,English,1,IT
+Echallan_Scam,Signal_Jumping,SMS,English,1,IT
+Lottery_Scam,Cash_Prize,SMS,English,1,Education
+Job_Legitimate,Application_Status,LinkedIn Forum,English,0,
+Echallan_Legitimate,Fastag Alert,WhatsApp,English,0,
+KYC_Legitimate,Credit Transaction,App Notification,English,0,
+Courier_Scam,Festive_Fraud,WhatsApp,English,1,IT
+Lottery_Scam,Wallet_Reward,SMS,English,1,Education
+Digital_Arrest,House_Arrest,SMS,English,1,IT
+KYC_Suspension,Verification,SMS,English,1,IT
+KYC_Suspension,24hr_Threat,Call,English,1,IT
+Job_Legitimate,OTP_Alert,App Notification,English,0,
+Lottery_Scam,Gift_Card,Call,English,1,Education
+Courier_Scam,Shipping_Error,Telegram,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,Email,English,0,
+Lottery_Scam,Travel_Prize,WhatsApp,English,1,Education
+KYC_Suspension,Mandatory_Update,WhatsApp,English,1,IT
+Job_Legitimate,Interview_Call,Email,English,0,
+KYC_Legitimate,OTP,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Lottery_Scam,Point_Redemption,Telegram,English,1,Education
+Digital_Arrest_Legitimate,Document_Confirmation,Email,English,0,
+Digital_Arrest,Customs_Fraud,SMS,English,1,IT
+Echallan_Legitimate,E-Challan Notification,SMS,English,0,
+Echallan_Scam,Signal_Jumping,SMS,English,1,IT
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+Tax_Refund_Scam,Tax_Credit,Telegram,English,1,IT
+Courier_Scam,Fake_Customs,Call,English,1,IT
+KYC_Suspension,PAN_Linking,Email,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,WhatsApp,English,0,
+Courier_Scam,Festive_Fraud,Email,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+KYC_Suspension,Mandatory_Update,SMS,English,1,IT
+Echallan_Scam,Impound_Threat,Email,English,1,IT
+Tax_Refund_Scam,Pending_Refund,Telegram,English,1,IT
+Echallan_Scam,Registration_Update,WhatsApp,English,1,IT
+KYC_Suspension,Temporary_Lock,SMS,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,App Notification,English,0,
+Courier_Scam,Unclaimed_Package,Email,English,1,IT
+Tax_Refund_Scam,Penalty_Threat,WhatsApp,English,1,IT
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Tax_Legitimate,TDS_Alert,SMS,English,0,
+Job_Scam,Interview_Pass,Email,English,1,Education
+KYC_Legitimate,OTP,WhatsApp,English,0,
+Digital_Arrest,Initial_Hook,Telegram,English,1,IT
+Courier_Scam,Customs_Fee,Call,English,1,IT
+KYC_Legitimate,OTP,Email,English,0,
+Electricity_Legitimate,Payment_Confirmation,WhatsApp,English,0,
+Digital_Arrest,Trafficking_Claim,Email,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+Tax_Refund_Scam,Refund_Approved,WhatsApp,English,1,IT
+Job_Legitimate,Application_Status,SMS,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,Amazon India,English,0,
+Digital_Arrest,NCB_Spoof,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,Email,English,0,
+Tax_Legitimate,General_Notification,Twitter/X Official,English,0,
+Tax_Refund_Scam,Document_Verification,Telegram,English,1,IT
+Tax_Legitimate,Account_Security,Official Portal,English,0,
+Lottery_Scam,Wallet_Reward,Telegram,English,1,Education
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+Lottery_Scam,Ecom_Reward,Call,English,1,Education
+Tax_Refund_Scam,Inflation_Check,Telegram,English,1,IT
+KYC_Legitimate,Debit Transaction,WhatsApp,English,0,
+Digital_Arrest,Trafficking_Claim,Call,English,1,IT
+KYC_Suspension,Service_Limitation,Email,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Tax_Legitimate,GST_Return_Filing,App Notification,English,0,
+KYC_Legitimate,Credit Transaction,SMS,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,Email,English,0,
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Tax_Legitimate,OTP_Alert,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Tax_Refund_Scam,Inflation_Check,WhatsApp,English,1,IT
+Echallan_Scam,Court_Escalation,WhatsApp,English,1,IT
+KYC_Legitimate,Account Statement,App Notification,English,0,
+Echallan_Scam,APK_Malware,WhatsApp,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,Official Website,English,0,
+Digital_Arrest,Initial_Hook,Email,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,SMS,English,0,
+Job_Scam,Survey_Task,SMS,English,1,Education
+Tax_Refund_Scam,Bank_Error,SMS,English,1,IT
+KYC_Suspension,Limit_Increase,SMS,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,WhatsApp,English,0,
+Job_Scam,TikTok_Likes,SMS,English,1,Education
+Courier_Scam,Unclaimed_Package,WhatsApp,English,1,IT
+Lottery_Legitimate,Amazon_Gift_Card,Amazon India,English,0,
+Lottery_Scam,Snapdeal_Spoof,Email,English,1,Education
+Electricity_Legitimate,Payment_Confirmation,WhatsApp,English,0,
+Lottery_Scam,Amazon_Pay,Telegram,English,1,Education
+Electricity_Legitimate,Disconnection_Notice,App Notification,English,0,
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Echallan_Legitimate,Fastag Alert,SMS,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,App Notification,English,0,
+Digital_Arrest,Identity_Misuse,Call,English,1,IT
+Courier_Scam,Seized_Package,Email,English,1,IT
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+Tax_Refund_Scam,KYC_Pending,SMS,English,1,IT
+Echallan_Legitimate,Fastag Alert,App Notification,English,0,
+Tax_Refund_Scam,Inflation_Check,WhatsApp,English,1,IT
+Tax_Legitimate,OTP_Alert,Official Portal,English,0,
+Electricity_Scam,Urgent_Threat,SMS,English,1,IT
+Job_Legitimate,Recruiter_Action,App Notification,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,SMS,English,0,
+Echallan_Scam,Signal_Jumping,Call,English,1,IT
+KYC_Legitimate,Debit Transaction,App Notification,English,0,
+Echallan_Scam,Mobile_Update,Call,English,1,IT
+Tax_Legitimate,Refund_Notification,Twitter/X Official,English,0,
+Digital_Arrest,Social_Media_Crime,Email,English,1,IT
+Tax_Refund_Scam,Refund_Approved,SMS,English,1,IT
+Tax_Refund_Scam,Malware_Link,Call,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,Email,English,0,
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Electricity_Scam,Token_Payment,Telegram,English,1,IT
+Electricity_Scam,SMS_Smishing,SMS,English,1,IT
+Courier_Scam,Prize_Delivery,Email,English,1,IT
+Echallan_Scam,Fine_Payment,SMS,English,1,IT
+Electricity_Scam,WhatsApp_Update,SMS,English,1,IT
+Echallan_Scam,Registration_Update,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+KYC_Suspension,24hr_Threat,WhatsApp,English,1,IT
+Electricity_Scam,Service_Ending,Email,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Electricity_Scam,Disconnection_Brents,Email,English,1,IT
+Courier_Scam,Emotional_Scam,SMS,English,1,IT
+Courier_Legitimate,Order Update,SMS,English,0,
+Lottery_Scam,Tax_Fee,WhatsApp,English,1,Education
+Job_Scam,Trust_Building,SMS,English,1,Education
+Tax_Legitimate,General_Notification,SMS,English,0,
+Digital_Arrest,Fake_Court,WhatsApp,English,1,IT
+Echallan_Legitimate,Registration Renewal,App Notification,English,0,
+Courier_Scam,India_Post,SMS,English,1,IT
+Lottery_Scam,Flipkart_Spoof,SMS,English,1,Education
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+KYC_Legitimate,Account Statement,WhatsApp,English,0,
+KYC_Suspension,24hr_Threat,WhatsApp,English,1,IT
+Digital_Arrest,Money_Laundering,Telegram,English,1,IT
+Job_Legitimate,Application_Status,Email,English,0,
+Echallan_Legitimate,Registration Renewal,Email,English,0,
+Courier_Scam,Emotional_Scam,WhatsApp,English,1,IT
+KYC_Suspension,Account_Review,WhatsApp,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,Email,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Lottery_Scam,Amazon_Pay,WhatsApp,English,1,Education
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Job_Scam,Indeed_Spoof,SMS,English,1,Education
+Electricity_Legitimate,General_Notification,WhatsApp,English,0,
+Digital_Arrest,Narcotics_Claim,Telegram,English,1,IT
+KYC_Legitimate,OTP,App Notification,English,0,
+Lottery_Scam,Tax_Fee,SMS,English,1,Education
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,UIDAI Portal,English,0,
+Job_Scam,TikTok_Likes,Call,English,1,Education
+Echallan_Legitimate,Registration Renewal,App Notification,English,0,
+Digital_Arrest,Fake_Court,Telegram,English,1,IT
+KYC_Legitimate,Balance Alert,SMS,English,0,
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Electricity_Scam,Disconnection_830,SMS,English,1,IT
+Electricity_Legitimate,Power_Failure_Alert,Email,English,0,
+KYC_Suspension,Verification,SMS,English,1,IT
+Echallan_Legitimate,Fastag Alert,WhatsApp,English,0,
+Tax_Refund_Scam,Payment_Inaccurate,Telegram,English,1,IT
+Courier_Scam,Handling_Fee,SMS,English,1,IT
+Lottery_Legitimate,Credit_Card_Rewards,HDFC Bank,English,0,
+KYC_Legitimate,Credit Transaction,Email,English,0,
+Lottery_Legitimate,Amazon_Gift_Card,WhatsApp,English,0,
+Digital_Arrest,Police_Spoof,Call,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Courier_Scam,BlueDart_Spoof,SMS,English,1,IT
+Job_Scam,TikTok_Task,Telegram,English,1,Education
+Lottery_Legitimate,Amazon_Pay_Cashback,App Notification,English,0,
+Electricity_Legitimate,Due_Date_Reminder,Official Website,English,0,
+KYC_Suspension,OTP_Theft,Email,English,1,IT
+Tax_Legitimate,ITR_Processing_Alert,SMS,English,0,
+Tax_Refund_Scam,Urgent_Refund,Email,English,1,IT
+Echallan_Scam,Parivahan_Spoof,WhatsApp,English,1,IT
+Electricity_Scam,Disconnection_Brents,Call,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,SMS,English,0,
+Tax_Refund_Scam,Bank_Update,WhatsApp,English,1,IT
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Echallan_Legitimate,Registration Renewal,Email,English,0,
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+KYC_Legitimate,KYC Confirmation,WhatsApp,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,SMS,English,0,
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Electricity_Scam,Disconnection_930,SMS,English,1,IT
+Job_Legitimate,Application_Status,Official Portal,English,0,
+KYC_Suspension,SBI_Block,Telegram,English,1,IT
+Tax_Refund_Scam,KYC_Pending,Email,English,1,IT
+KYC_Legitimate,Account Statement,App Notification,English,0,
+Digital_Arrest_Legitimate,Vaccination_Update,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Service_Notification,Email,English,0,
+Electricity_Scam,Disconnection_930,Email,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Lottery_Scam,Snapdeal_Spoof,Email,English,1,Education
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Electricity_Legitimate,Payment_Confirmation,Email,English,0,
+Lottery_Scam,Bank_Verification,WhatsApp,English,1,Education
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+KYC_Legitimate,Balance Alert,SMS,English,0,
+KYC_Suspension,Security_Alert,Telegram,English,1,IT
+Electricity_Scam,Service_Suspension,Email,English,1,IT
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+Job_Scam,Bonus_Event,Telegram,English,1,Education
+Electricity_Scam,Urgent_Contact,Telegram,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Lottery_Scam,Gift_Card,Email,English,1,Education
+Electricity_Legitimate,Power_Failure_Alert,App Notification,English,0,
+Echallan_Legitimate,E-Challan Notification,Official Portal,English,0,
+Tax_Refund_Scam,Vishing_Threat,Call,English,1,IT
+Digital_Arrest_Legitimate,OTP_Alert,WhatsApp,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,WhatsApp,English,0,
+Tax_Refund_Scam,Underreported_Income,WhatsApp,English,1,IT
+Electricity_Legitimate,Due_Date_Reminder,Email,English,0,
+Courier_Scam,Fake_Customs,Telegram,English,1,IT
+KYC_Suspension,Service_Block,WhatsApp,English,1,IT
+Echallan_Scam,Helmet_Violation,Call,English,1,IT
+KYC_Legitimate,UPI Confirmation,Email,English,0,
+Electricity_Scam,Typo_Detection_Bypass,WhatsApp,English,1,IT
+Tax_Refund_Scam,Underreported_Income,Telegram,English,1,IT
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Electricity_Legitimate,Power_Failure_Alert,App Notification,English,0,
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Lottery_Scam,Cashback,SMS,English,1,Education
+Tax_Refund_Scam,Pending_Credit,Telegram,English,1,IT
+Digital_Arrest,NIA_Spoof,SMS,English,1,IT
+Echallan_Legitimate,E-Challan Notification,Official Portal,English,0,
+Echallan_Scam,APK_Malware,SMS,English,1,IT
+Digital_Arrest,Hacking_Claim,SMS,English,1,IT
+Lottery_Scam,Wallet_Reward,Telegram,English,1,Education
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Job_Scam,Training_Fee,SMS,English,1,Education
+Lottery_Legitimate,Amazon_Pay_Cashback,Email,English,0,
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+Tax_Legitimate,Account_Security,SMS,English,0,
+Digital_Arrest_Legitimate,Service_Notification,WhatsApp,English,0,
+Digital_Arrest,CBI_Spoof,WhatsApp,English,1,IT
+Tax_Legitimate,Refund_Notification,Email,English,0,
+Courier_Scam,Verification,Call,English,1,IT
+Tax_Legitimate,OTP_Alert,Official Portal,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,Official Website,English,0,
+Job_Scam,Google_Review,Call,English,1,Education
+Tax_Refund_Scam,Discrepancy,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,App Notification,English,0,
+Digital_Arrest,Interrogation,WhatsApp Video,English,1,IT
+Electricity_Scam,Spelling_Errors,WhatsApp,English,1,IT
+KYC_Suspension,Call_Back,Call,English,1,IT
+Digital_Arrest_Legitimate,Vaccination_Update,CoWIN Portal,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,WhatsApp,English,0,
+Tax_Legitimate,GST_Registration,WhatsApp,English,0,
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Digital_Arrest,Fake_Court,SMS,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Job_Scam,Amazon_WFH,Telegram,English,1,Education
+Digital_Arrest_Legitimate,Document_Confirmation,App Notification,English,0,
+KYC_Suspension,Account_Block,Call,English,1,IT
+Tax_Refund_Scam,Bank_Update,Call,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+KYC_Suspension,Vishing_Script,Telegram,English,1,IT
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Digital_Arrest,NCB_Spoof,SMS,English,1,IT
+KYC_Suspension,Account_Hold,WhatsApp,English,1,IT
+Tax_Refund_Scam,Document_Verification,Call,English,1,IT
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,WhatsApp,English,0,
+Job_Legitimate,Interview_Status,Email,English,0,
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,SMS,English,0,
+Job_Scam,Profile_Match,Telegram,English,1,Education
+Tax_Legitimate,Tax_Payment_Confirmation,SMS,English,0,
+KYC_Legitimate,OTP,WhatsApp,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,WhatsApp,English,0,
+Courier_Scam,Customs_Fee,Call,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,Service Plus,English,0,
+Tax_Legitimate,General_Notification,SMS,English,0,
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Courier_Scam,Invalid_Address,Telegram,English,1,IT
+Digital_Arrest,National_Security,SMS,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,SMS,English,0,
+Job_Legitimate,Interview_Call,SMS,English,0,
+KYC_Suspension,India_Post_KYC,Telegram,English,1,IT
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Electricity_Scam,Verification_Call,Email,English,1,IT
+Tax_Refund_Scam,Discrepancy,Call,English,1,IT
+KYC_Legitimate,UPI Confirmation,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Job_Scam,Glassdoor_Spoof,WhatsApp,English,1,Education
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Lottery_Scam,Amazon_Festive,SMS,English,1,Education
+Courier_Legitimate,Tracking Alert,Email,English,0,
+KYC_Legitimate,OTP,App Notification,English,0,
+Job_Legitimate,Interview_Status,SMS,English,0,
+KYC_Legitimate,Account Statement,SMS,English,0,
+Job_Scam,Profile_Match,SMS,English,1,Education
+Lottery_Scam,KBC_Spoof,WhatsApp,English,1,Education
+Digital_Arrest,Fund_Audit,Call,English,1,IT
+KYC_Suspension,24hr_Threat,SMS,English,1,IT
+KYC_Suspension,SBI_YONO,Telegram,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+KYC_Suspension,SBI_YONO,WhatsApp,English,1,IT
+Job_Legitimate,Job_Alert,Shine Help,English,0,
+Digital_Arrest,PAN_Link,Email,English,1,IT
+Echallan_Legitimate,Fastag Alert,WhatsApp,English,0,
+Courier_Legitimate,Order Update,App Notification,English,0,
+Lottery_Scam,Snapdeal_Spoof,SMS,English,1,Education
+Job_Legitimate,Recruiter_Action,SMS,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Vaccination_Update,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Electricity_Scam,Bill_Specific,Call,English,1,IT
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Tax_Refund_Scam,IRS_Spoof,SMS,English,1,IT
+Echallan_Scam,Blacklisted_Vehicle,Call,English,1,IT
+Tax_Legitimate,Refund_Notification,SMS,English,0,
+Echallan_Scam,Signal_Jumping,Call,English,1,IT
+Job_Legitimate,OTP_Alert,WhatsApp,English,0,
+Echallan_Scam,Court_Escalation,Call,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,Official Website,English,0,
+Job_Legitimate,Application_Status,SMS,English,0,
+Electricity_Legitimate,Maintenance_Alert,WhatsApp,English,0,
+Courier_Scam,Fake_Customs,SMS,English,1,IT
+Job_Legitimate,Application_Status,App Notification,English,0,
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+Job_Legitimate,Interview_Call,App Notification,English,0,
+KYC_Legitimate,OTP,App Notification,English,0,
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Electricity_Scam,Phishing_Link,Email,English,1,IT
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Echallan_Scam,Multiple_Fines,SMS,English,1,IT
+Lottery_Legitimate,Flipkart_SuperCoins,App Notification,English,0,
+Tax_Refund_Scam,Profile_Upgrade,WhatsApp,English,1,IT
+Electricity_Legitimate,Power_Failure_Alert,Email,English,0,
+Electricity_Scam,Disconnection,WhatsApp,English,1,IT
+Job_Scam,Survey_Task,Telegram,English,1,Education
+Digital_Arrest_Legitimate,Aadhaar_Update,SMS,English,0,
+Digital_Arrest,Police_Spoof,Email,English,1,IT
+KYC_Suspension,India_Post_KYC,SMS,English,1,IT
+Echallan_Legitimate,OTP Alert,WhatsApp,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,Email,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,SMS,English,0,
+Electricity_Scam,Billing_Update,Call,English,1,IT
+Electricity_Legitimate,General_Notification,WhatsApp,English,0,
+Echallan_Scam,License_Suspension,Call,English,1,IT
+Job_Legitimate,Application_Status,Company Career Page,English,0,
+Echallan_Scam,Mobile_Update,Call,English,1,IT
+Digital_Arrest,Fine_Payment,SMS,English,1,IT
+KYC_Legitimate,OTP,Email,English,0,
+Job_Scam,Google_Review,Telegram,English,1,Education
+Digital_Arrest,NCB_Spoof,Call,English,1,IT
+Tax_Refund_Scam,Pending_Refund,WhatsApp,English,1,IT
+Lottery_Scam,Gadget_Prize,SMS,English,1,Education
+Electricity_Scam,Disconnection_830,WhatsApp,English,1,IT
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Echallan_Legitimate,Payment Confirmation,Email,English,0,
+Job_Legitimate,Assessment_Alert,Email,English,0,
+Echallan_Scam,Impound_Threat,SMS,English,1,IT
+Echallan_Scam,Court_Summons,Email,English,1,IT
+Job_Scam,Social_Likes,SMS,English,1,Education
+KYC_Legitimate,Debit Transaction,App Notification,English,0,
+Tax_Refund_Scam,Malware_Link,SMS,English,1,IT
+Lottery_Scam,Handling_Fee,Email,English,1,Education
+Courier_Scam,Seized_Package,SMS,English,1,IT
+Digital_Arrest,House_Arrest,Telegram,English,1,IT
+KYC_Legitimate,UPI Confirmation,WhatsApp,English,0,
+Job_Legitimate,Interview_Call,SMS,English,0,
+Job_Scam,YouTube_Task,Call,English,1,Education
+Courier_Scam,Address_Update,Call,English,1,IT
+Job_Scam,Amazon_WFH,Call,English,1,Education
+Tax_Legitimate,GST_Return_Filing,Email,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+Digital_Arrest,Fake_Court,Email,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,SMS,English,0,
+Electricity_Legitimate,Disconnection_Notice,SMS,English,0,
+Job_Legitimate,Job_Recommendation,App Notification,English,0,
+KYC_Legitimate,Account Statement,SMS,English,0,
+Courier_Scam,Expedite_Fee,Email,English,1,IT
+Electricity_Legitimate,Disconnection_Notice,Email,English,0,
+KYC_Legitimate,Account Statement,SMS,English,0,
+Lottery_Scam,Wallet_Reward,Email,English,1,Education
+Digital_Arrest_Legitimate,Document_Confirmation,App Notification,English,0,
+Lottery_Scam,Mobile_Lucky,WhatsApp,English,1,Education
+KYC_Legitimate,Account Statement,Email,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,Scribd Document,English,0,
+Tax_Refund_Scam,APK_Malware,SMS,English,1,IT
+Job_Scam,TikTok_Likes,Call,English,1,Education
+Electricity_Scam,Verification_Call,WhatsApp,English,1,IT
+Digital_Arrest,Fund_Audit,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Security_Alert,DigiLocker,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,SMS,English,0,
+Electricity_Scam,Due_Update,SMS,English,1,IT
+Electricity_Scam,BESCOM_Spoof,WhatsApp,English,1,IT
+Echallan_Legitimate,OTP Alert,SMS,English,0,
+Digital_Arrest,National_Security,Call,English,1,IT
+Echallan_Scam,Signal_Jumping,WhatsApp,English,1,IT
+Electricity_Scam,WhatsApp_Update,WhatsApp,English,1,IT
+Electricity_Scam,Billing_Update,Telegram,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,SMS,English,0,
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+Electricity_Scam,Service_Ending,SMS,English,1,IT
+Lottery_Scam,Gift_Card,WhatsApp,English,1,Education
+Job_Scam,eBay_Task,WhatsApp,English,1,Education
+Lottery_Legitimate,Flipkart_SuperCoins,Flipkart,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,Email,English,0,
+Tax_Refund_Scam,Refund_Approved,Email,English,1,IT
+Echallan_Legitimate,Fastag Alert,Consumer Forum,English,0,
+KYC_Suspension,Mandatory_Update,Call,English,1,IT
+Electricity_Scam,Verification_Call,Call,English,1,IT
+Digital_Arrest,Interrogation,Email,English,1,IT
+Electricity_Scam,BESCOM_Spoof,Telegram,English,1,IT
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+Courier_Scam,Festive_Fraud,SMS,English,1,IT
+Lottery_Scam,Gift_Card,SMS,English,1,Education
+KYC_Legitimate,OTP,SMS,English,0,
+Job_Scam,Bonus_Event,Telegram,English,1,Education
+Digital_Arrest,NIA_Spoof,Email,English,1,IT
+Echallan_Scam,Court_Escalation,SMS,English,1,IT
+KYC_Suspension,PAN_Expiry,Telegram,English,1,IT
+Electricity_Scam,TNEB_Spoof,Email,English,1,IT
+Electricity_Scam,Disconnection_Brents,Email,English,1,IT
+Digital_Arrest_Legitimate,Document_Confirmation,DigiLocker,English,0,
+Courier_Scam,Customs_Fee,Email,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+KYC_Suspension,India_Post_KYC,Email,English,1,IT
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Tax_Refund_Scam,KYC_Pending,Email,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,Email,English,0,
+KYC_Suspension,Account_Review,Call,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,Official Portal,English,0,
+KYC_Suspension,Service_Limitation,WhatsApp,English,1,IT
+KYC_Suspension,Account_Hold,Call,English,1,IT
+Courier_Scam,Failed_Delivery,SMS,English,1,IT
+Job_Legitimate,Application_Status,Company Career Page,English,0,
+Tax_Refund_Scam,Penalty_Threat,Email,English,1,IT
+Electricity_Scam,Disconnection_930,Email,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+Digital_Arrest,Social_Media_Crime,Telegram,English,1,IT
+Lottery_Scam,Amazon_Pay,Email,English,1,Education
+KYC_Legitimate,Credit Transaction,App Notification,English,0,
+Job_Legitimate,Recruiter_Action,App Notification,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Document_Confirmation,App Notification,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,Email,English,0,
+Digital_Arrest,Total_Control,WhatsApp,English,1,IT
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Lottery_Scam,Walmart_Spoof,SMS,English,1,Education
+Digital_Arrest,National_Security,WhatsApp Video,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Echallan_Scam,Overspeeding,Telegram,English,1,IT
+Courier_Scam,Identity_Verification,Email,English,1,IT
+KYC_Suspension,Security_Alert,WhatsApp,English,1,IT
+Tax_Refund_Scam,Filing_Error,SMS,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,SMS,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+KYC_Legitimate,OTP,Email,English,0,
+Echallan_Scam,License_Cancel,SMS,English,1,IT
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Job_Legitimate,Assessment_Alert,Official Portal,English,0,
+Job_Legitimate,Job_Recommendation,WhatsApp,English,0,
+Digital_Arrest,Social_Media_Crime,WhatsApp Video,English,1,IT
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Tax_Refund_Scam,Penalty_Threat,SMS,English,1,IT
+Tax_Legitimate,TDS_Alert,App Notification,English,0,
+Job_Scam,Interview_Pass,SMS,English,1,Education
+Electricity_Legitimate,Disconnection_Notice,App Notification,English,0,
+Lottery_Scam,RBI_Clearance,Call,English,1,Education
+Digital_Arrest,Hacking_Claim,Email,English,1,IT
+Digital_Arrest,CBI_Spoof,Email,English,1,IT
+Tax_Refund_Scam,Vishing_Threat,WhatsApp,English,1,IT
+Tax_Refund_Scam,Profile_Upgrade,Call,English,1,IT
+Digital_Arrest,Virtual_Court,Call,English,1,IT
+Echallan_Legitimate,Fastag Alert,App Notification,English,0,
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Lottery_Scam,Bank_Verification,SMS,English,1,Education
+Job_Legitimate,Interview_Call,Email,English,0,
+KYC_Suspension,India_Post_KYC,Call,English,1,IT
+KYC_Suspension,SBI_Spoof,SMS,English,1,IT
+Courier_Legitimate,Order Update,WhatsApp,English,0,
+Echallan_Legitimate,Payment Confirmation,App Notification,English,0,
+Tax_Legitimate,Tax_Payment_Confirmation,Email,English,0,
+Tax_Refund_Scam,Pending_Refund,Call,English,1,IT
+KYC_Legitimate,Account Statement,Email,English,0,
+KYC_Suspension,Profile_Update,SMS,English,1,IT
+Tax_Refund_Scam,KYC_Pending,SMS,English,1,IT
+Digital_Arrest,Money_Laundering,Telegram,English,1,IT
+Lottery_Scam,Tax_Fee,Call,English,1,Education
+Courier_Scam,Seized_Package,SMS,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,Official Website,English,0,
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Job_Legitimate,Application_Status,App Notification,English,0,
+Digital_Arrest_Legitimate,Passport_Status,Passport Seva,English,0,
+Courier_Scam,Seized_Package,Email,English,1,IT
+KYC_Legitimate,Balance Alert,Email,English,0,
+Digital_Arrest,Social_Media_Crime,Telegram,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Official Portal,English,0,
+Electricity_Legitimate,Disconnection_Notice,App Notification,English,0,
+Digital_Arrest_Legitimate,Security_Alert,App Notification,English,0,
+Job_Scam,Survey_Task,SMS,English,1,Education
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Lottery_Scam,Mobile_Lucky,Call,English,1,Education
+Digital_Arrest_Legitimate,Vaccination_Update,WhatsApp,English,0,
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Job_Scam,HR_Spoof,Telegram,English,1,Education
+Electricity_Scam,Executive_Call,SMS,English,1,IT
+Tax_Legitimate,General_Notification,Official Portal,English,0,
+Lottery_Scam,Gadget_Prize,Telegram,English,1,Education
+Tax_Refund_Scam,Pending_Credit,Email,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,App Notification,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Lottery_Scam,KBC_Spoof,SMS,English,1,Education
+Tax_Refund_Scam,Evasion_Alert,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,Cybercrime Portal,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+KYC_Suspension,Account_Hold,SMS,English,1,IT
+Electricity_Scam,SMS_Smishing,Telegram,English,1,IT
+Job_Scam,Survey_Task,SMS,English,1,Education
+Lottery_Legitimate,Credit_Card_Rewards,Email,English,0,
+KYC_Suspension,Service_Block,SMS,English,1,IT
+Echallan_Scam,Signal_Jumping,SMS,English,1,IT
+KYC_Legitimate,KYC Confirmation,App Notification,English,0,
+Electricity_Scam,Phishing_Link,WhatsApp,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+KYC_Suspension,24hr_Threat,Telegram,English,1,IT
+Lottery_Scam,Wallet_Reward,SMS,English,1,Education
+Digital_Arrest_Legitimate,Cyber_Awareness,Email,English,0,
+Courier_Legitimate,Tracking Alert,Email,English,0,
+Courier_Scam,Expedite_Fee,Email,English,1,IT
+Lottery_Scam,Railways_Spoof,Email,English,1,Education
+Electricity_Legitimate,Bill_Generation_Alert,App Notification,English,0,
+Job_Scam,Social_Likes,SMS,English,1,Education
+Lottery_Scam,Quiz_Winner,Email,English,1,Education
+Digital_Arrest,ED_Spoof,SMS,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,App Notification,English,0,
+Digital_Arrest,CBI_Spoof,Skype,English,1,IT
+KYC_Legitimate,Account Statement,Email,English,0,
+Electricity_Scam,Disconnection_930,SMS,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+Tax_Refund_Scam,Document_Verification,Email,English,1,IT
+Tax_Legitimate,GST_Registration,Official Portal,English,0,
+Echallan_Scam,Lok_Adalat,Email,English,1,IT
+Lottery_Scam,Snapdeal_Spoof,WhatsApp,English,1,Education
+Digital_Arrest,Fake_Warrant,Call,English,1,IT
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Lottery_Scam,Gadget_Prize,Telegram,English,1,Education
+Courier_Scam,Failed_Contact,SMS,English,1,IT
+Electricity_Legitimate,Power_Failure_Alert,WhatsApp,English,0,
+Courier_Scam,Return_Prevention,Call,English,1,IT
+Job_Scam,eBay_Task,SMS,English,1,Education
+Electricity_Scam,Disconnection_Brents,Email,English,1,IT
+Echallan_Legitimate,E-Challan Notification,Email,English,0,
+Job_Legitimate,Recruiter_Action,SMS,English,0,
+Job_Legitimate,Job_Recommendation,App Notification,English,0,
+Lottery_Legitimate,PhonePe_Cashback,SMS,English,0,
+KYC_Suspension,Final_Notice,Telegram,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,WhatsApp,English,0,
+KYC_Legitimate,Debit Transaction,Email,English,0,
+KYC_Legitimate,Credit Transaction,WhatsApp,English,0,
+Echallan_Scam,Multiple_Fines,WhatsApp,English,1,IT
+Courier_Scam,Return_Threat,Email,English,1,IT
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+Digital_Arrest,Fake_Warrant,Telegram,English,1,IT
+Echallan_Scam,Parivahan_Spoof,Call,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Job_Scam,Social_Likes,Telegram,English,1,Education
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Digital_Arrest,Trafficking_Claim,Call,English,1,IT
+Echallan_Legitimate,Payment Confirmation,WhatsApp,English,0,
+Job_Scam,Survey_Task,Call,English,1,Education
+Echallan_Legitimate,Registration Renewal,Official Portal,English,0,
+Job_Scam,Glassdoor_Spoof,Call,English,1,Education
+Digital_Arrest,Social_Media_Crime,Email,English,1,IT
+Electricity_Legitimate,Due_Date_Reminder,WhatsApp,English,0,
+Job_Legitimate,Application_Status,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,SMS,English,0,
+Courier_Scam,Festive_Fraud,SMS,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+Electricity_Legitimate,General_Notification,Official Website,English,0,
+KYC_Legitimate,Account Statement,WhatsApp,English,0,
+Electricity_Legitimate,Disconnection_Notice,Email,English,0,
+Digital_Arrest_Legitimate,Document_Confirmation,SMS,English,0,
+Electricity_Scam,Service_Suspension,Telegram,English,1,IT
+Electricity_Scam,Urgent_Contact,WhatsApp,English,1,IT
+Courier_Scam,India_Post,SMS,English,1,IT
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+KYC_Legitimate,KYC Confirmation,Email,English,0,
+Job_Scam,Crypto_Payment,WhatsApp,English,1,Education
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,Amazon India,English,0,
+Electricity_Scam,Disconnection_Brents,Telegram,English,1,IT
+Electricity_Legitimate,Maintenance_Alert,App Notification,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,SMS,English,0,
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+KYC_Legitimate,Credit Transaction,SMS,English,0,
+Job_Scam,Google_Review,WhatsApp,English,1,Education
+KYC_Suspension,SBI_YONO,Telegram,English,1,IT
+Tax_Refund_Scam,Vishing_Threat,WhatsApp,English,1,IT
+Tax_Refund_Scam,Urgent_Refund,Telegram,English,1,IT
+Lottery_Legitimate,Amazon_Pay_Cashback,Email,English,0,
+Courier_Scam,Unclaimed_Package,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Tax_Refund_Scam,IRS_Spoof,WhatsApp,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,Paytm,English,0,
+Electricity_Scam,Disconnection_830,SMS,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,WhatsApp,English,0,
+Job_Scam,Movie_Review,Email,English,1,Education
+Digital_Arrest,Customs_Fraud,Telegram,English,1,IT
+Tax_Legitimate,Account_Security,App Notification,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,Email,English,0,
+Electricity_Legitimate,Meter_Reading_Alert,Email,English,0,
+Electricity_Scam,Due_Update,Telegram,English,1,IT
+KYC_Legitimate,OTP,WhatsApp,English,0,
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Electricity_Scam,Smart_Meter,WhatsApp,English,1,IT
+Digital_Arrest,Narcotics_Claim,SMS,English,1,IT
+Tax_Refund_Scam,Inflation_Check,Call,English,1,IT
+Job_Scam,HR_Spoof,SMS,English,1,Education
+KYC_Suspension,Threat_Lock,Telegram,English,1,IT
+Lottery_Scam,Web_Winner,SMS,English,1,Education
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+KYC_Suspension,OTP_Theft,Call,English,1,IT
+Courier_Legitimate,Booking,App Notification,English,0,
+Digital_Arrest,PAN_Link,Email,English,1,IT
+Echallan_Scam,Multiple_Fines,SMS,English,1,IT
+Courier_Scam,Seized_Package,WhatsApp,English,1,IT
+Courier_Scam,Invalid_Address,Telegram,English,1,IT
+Tax_Refund_Scam,Malware_Link,Telegram,English,1,IT
+Digital_Arrest,PAN_Link,Telegram,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,Email,English,0,
+Digital_Arrest,Trafficking_Claim,Email,English,1,IT
+Lottery_Scam,Point_Redemption,Email,English,1,Education
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+KYC_Legitimate,OTP,App Notification,English,0,
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+Courier_Scam,Handling_Fee,WhatsApp,English,1,IT
+KYC_Suspension,SBI_Spoof,Telegram,English,1,IT
+KYC_Suspension,PAN_Expiry,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+KYC_Legitimate,OTP,SMS,English,0,
+Electricity_Scam,MSEB_Spoof,Telegram,English,1,IT
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+KYC_Legitimate,OTP,SMS,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,Paytm,English,0,
+Digital_Arrest_Legitimate,Security_Alert,App Notification,English,0,
+Electricity_Scam,Disconnection_Brents,Call,English,1,IT
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Job_Legitimate,Recruiter_Action,App Notification,English,0,
+Electricity_Legitimate,Registration_Confirmation,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,SMS,English,0,
+Job_Scam,Trust_Building,SMS,English,1,Education
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Job_Scam,Movie_Review,Call,English,1,Education
+Lottery_Scam,Amazon_Festive,Telegram,English,1,Education
+Lottery_Legitimate,Flipkart_SuperCoins,Flipkart,English,0,
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Job_Legitimate,Interview_Status,WhatsApp,English,0,
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+KYC_Suspension,Temporary_Lock,SMS,English,1,IT
+Job_Scam,Crypto_Payment,WhatsApp,English,1,Education
+Lottery_Legitimate,Credit_Card_Rewards,App Notification,English,0,
+Electricity_Scam,Disconnection_830,Telegram,English,1,IT
+Echallan_Scam,Signal_Jumping,Call,English,1,IT
+Tax_Refund_Scam,Pending_Credit,SMS,English,1,IT
+KYC_Suspension,Mobile_Banking,SMS,English,1,IT
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+Job_Scam,Survey_Task,Telegram,English,1,Education
+Echallan_Scam,QR_Scam,Telegram,English,1,IT
+KYC_Legitimate,Balance Alert,WhatsApp,English,0,
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,SMS,English,0,
+Lottery_Legitimate,PhonePe_Cashback,PhonePe,English,0,
+Courier_Scam,Shipping_Error,WhatsApp,English,1,IT
+Tax_Legitimate,ITR_Processing_Alert,SMS,English,0,
+KYC_Legitimate,Balance Alert,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+Digital_Arrest,Hacking_Claim,Email,English,1,IT
+Lottery_Scam,Gift_Card,Call,English,1,Education
+KYC_Suspension,OTP_Theft,WhatsApp,English,1,IT
+Digital_Arrest,Social_Media_Crime,Email,English,1,IT
+Courier_Legitimate,Tracking Alert,WhatsApp,English,0,
+Job_Scam,Google_Review,Telegram,English,1,Education
+Electricity_Scam,Spelling_Errors,Email,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,SMS,English,0,
+Courier_Scam,Fake_Customs,Call,English,1,IT
+Tax_Legitimate,Refund_Notification,SMS,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Electricity_Legitimate,Due_Date_Reminder,SMS,English,0,
+Lottery_Scam,Snapdeal_Spoof,SMS,English,1,Education
+Courier_Scam,Failed_Delivery,Call,English,1,IT
+Echallan_Scam,Court_Summons,SMS,English,1,IT
+Electricity_Legitimate,Disconnection_Notice,WhatsApp,English,0,
+Tax_Legitimate,GST_Return_Filing,App Notification,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,App Notification,English,0,
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Courier_Scam,Storage_Fee,Email,English,1,IT
+KYC_Legitimate,Balance Alert,SMS,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,SMS,English,0,
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Courier_Scam,Verification,Telegram,English,1,IT
+Digital_Arrest,Narcotics_Claim,SMS,English,1,IT
+Electricity_Scam,Token_Payment,WhatsApp,English,1,IT
+Tax_Legitimate,GST_Registration,App Notification,English,0,
+Job_Legitimate,Interview_Status,SMS,English,0,
+Digital_Arrest,Customs_Fraud,SMS,English,1,IT
+Echallan_Legitimate,Fastag Alert,SMS,English,0,
+Tax_Legitimate,GST_Registration,Official Portal,English,0,
+Courier_Scam,Expedite_Fee,Telegram,English,1,IT
+Echallan_Legitimate,E-Challan Notification,SMS,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,WhatsApp,English,0,
+Digital_Arrest,Threat_Family,WhatsApp,English,1,IT
+Echallan_Scam,APK_Malware,Email,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Tax_Refund_Scam,Exemption_Offer,Email,English,1,IT
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Echallan_Scam,UPI_Payment,WhatsApp,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Tax_Refund_Scam,GST_Suspension,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Courier_Scam,Expedite_Fee,Email,English,1,IT
+Job_Scam,Bonus_Event,Telegram,English,1,Education
+Job_Scam,eBay_Task,Email,English,1,Education
+KYC_Legitimate,Debit Transaction,SMS,English,0,
+Tax_Refund_Scam,Evasion_Alert,Call,English,1,IT
+Tax_Refund_Scam,Penalty_Threat,WhatsApp,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,App Notification,English,0,
+Job_Scam,Google_Review,Telegram,English,1,Education
+Echallan_Scam,Helmet_Violation,WhatsApp,English,1,IT
+Job_Legitimate,Job_Alert,Foundit Help,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,Official Website,English,0,
+Electricity_Scam,Executive_Call,WhatsApp,English,1,IT
+KYC_Legitimate,UPI Confirmation,Email,English,0,
+Echallan_Scam,License_Suspension,SMS,English,1,IT
+Tax_Refund_Scam,Document_Verification,Telegram,English,1,IT
+Job_Scam,Initial_Contact,Telegram,English,1,Education
+Tax_Legitimate,Refund_Notification,WhatsApp,English,0,
+Tax_Refund_Scam,Exemption_Offer,Call,English,1,IT
+Echallan_Scam,Overspeeding,SMS,English,1,IT
+Tax_Legitimate,Refund_Notification,App Notification,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,WhatsApp,English,0,
+Job_Legitimate,Job_Recommendation,LinkedIn Forum,English,0,
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Digital_Arrest,Fake_Warrant,Telegram,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,PhonePe,English,0,
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Lottery_Scam,Survey_Winner,Call,English,1,Education
+KYC_Suspension,Profile_Update,Call,English,1,IT
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Job_Legitimate,Application_Status,App Notification,English,0,
+Courier_Scam,Customs_Fee,SMS,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Echallan_Scam,Speed_Camera,SMS,English,1,IT
+Digital_Arrest,Hacking_Claim,Telegram,English,1,IT
+Tax_Legitimate,Refund_Notification,SMS,English,0,
+KYC_Legitimate,Debit Transaction,App Notification,English,0,
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Courier_Scam,India_Post,Email,English,1,IT
+Tax_Refund_Scam,Filing_Error,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Courier_Scam,International_Shipment,Telegram,English,1,IT
+KYC_Suspension,Account_Suspension,Telegram,English,1,IT
+Job_Legitimate,Application_Status,WhatsApp,English,0,
+Job_Scam,HR_Spoof,Email,English,1,Education
+Job_Legitimate,Interview_Status,Email,English,0,
+Electricity_Scam,Due_Update,SMS,English,1,IT
+Tax_Refund_Scam,Document_Verification,Email,English,1,IT
+KYC_Suspension,PAN_Linking,Email,English,1,IT
+Digital_Arrest,Trafficking_Claim,Email,English,1,IT
+Tax_Refund_Scam,Investigation,Call,English,1,IT
+KYC_Legitimate,OTP,Email,English,0,
+Electricity_Scam,Disconnection_930,Call,English,1,IT
+KYC_Suspension,SBI_Block,SMS,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+KYC_Suspension,PAN_Expiry,Call,English,1,IT
+Job_Scam,Bonus_Event,Telegram,English,1,Education
+Courier_Scam,Storage_Fee,SMS,English,1,IT
+Tax_Refund_Scam,Investigation,WhatsApp,English,1,IT
+Courier_Legitimate,Delivery Confirmation,App Notification,English,0,
+Courier_Scam,India_Post,Call,English,1,IT
+Electricity_Legitimate,Disconnection_Notice,Email,English,0,
+Digital_Arrest,CBI_Spoof,Call,English,1,IT
+Courier_Scam,Shipping_Error,SMS,English,1,IT
+Courier_Scam,Storage_Fee,WhatsApp,English,1,IT
+Job_Legitimate,Interview_Status,SMS,English,0,
+Tax_Refund_Scam,Vishing_Threat,SMS,English,1,IT
+KYC_Suspension,SBI_YONO,Email,English,1,IT
+Job_Scam,Product_Booster,Call,English,1,Education
+Electricity_Scam,Verification_Call,Telegram,English,1,IT
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Tax_Legitimate,GST_Return_Filing,SMS,English,0,
+Lottery_Legitimate,Paytm_UPI_Reward,SMS,English,0,
+KYC_Suspension,Mobile_Banking,SMS,English,1,IT
+Echallan_Scam,Fine_Alert,SMS,English,1,IT
+Job_Legitimate,Interview_Call,Email,English,0,
+Lottery_Scam,Quiz_Winner,Telegram,English,1,Education
+Tax_Refund_Scam,Exemption_Offer,SMS,English,1,IT
+Electricity_Scam,Disconnection,Call,English,1,IT
+Electricity_Scam,System_Update,WhatsApp,English,1,IT
+Courier_Scam,Festive_Fraud,SMS,English,1,IT
+Courier_Scam,Verification,WhatsApp,English,1,IT
+KYC_Suspension,Profile_Update,SMS,English,1,IT
+Courier_Scam,BlueDart_Spoof,Email,English,1,IT
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+KYC_Suspension,Service_Block,Telegram,English,1,IT
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Tax_Legitimate,OTP_Alert,App Notification,English,0,
+Digital_Arrest,Trafficking_Claim,SMS,English,1,IT
+Echallan_Scam,Payment_Failed,Email,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Tax_Refund_Scam,Tax_Credit,SMS,English,1,IT
+Job_Legitimate,Application_Status,SMS,English,0,
+Lottery_Legitimate,Paytm_UPI_Reward,App Notification,English,0,
+Digital_Arrest,NIA_Spoof,Call,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Tax_Legitimate,ITR_Processing_Alert,Official Portal,English,0,
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,WhatsApp,English,0,
+Lottery_Legitimate,Amazon_Gift_Card,App Notification,English,0,
+Job_Scam,Profile_Match,Email,English,1,Education
+Lottery_Legitimate,Flipkart_SuperCoins,Flipkart,English,0,
+Courier_Scam,Tracking_Link,Telegram,English,1,IT
+KYC_Suspension,Vishing_Script,Telegram,English,1,IT
+Tax_Refund_Scam,Pending_Credit,Email,English,1,IT
+Job_Scam,Glassdoor_Spoof,Call,English,1,Education
+Tax_Refund_Scam,Exemption_Offer,WhatsApp,English,1,IT
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Electricity_Legitimate,Registration_Confirmation,App Notification,English,0,
+KYC_Suspension,SBI_Spoof,SMS,English,1,IT
+Electricity_Scam,Verification_Call,SMS,English,1,IT
+Tax_Refund_Scam,APK_Malware,Call,English,1,IT
+Electricity_Legitimate,Smart_Meter_Notification,Email,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,Email,English,0,
+Courier_Scam,India_Post,WhatsApp,English,1,IT
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Electricity_Scam,App_Download,Telegram,English,1,IT
+Echallan_Scam,Signal_Jumping,WhatsApp,English,1,IT
+KYC_Suspension,Call_Back,SMS,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,Cybercrime Portal,English,0,
+Lottery_Scam,KBC_Spoof,Email,English,1,Education
+KYC_Suspension,SBI_Block,Email,English,1,IT
+Job_Legitimate,Application_Status,Company Career Page,English,0,
+Electricity_Legitimate,Power_Failure_Alert,App Notification,English,0,
+Echallan_Scam,Confiscation_Threat,Telegram,English,1,IT
+Echallan_Scam,Court_Summons,Call,English,1,IT
+Lottery_Legitimate,Credit_Card_Rewards,HDFC Bank,English,0,
+Lottery_Scam,Amazon_Festive,Telegram,English,1,Education
+Job_Scam,YouTube_Task,Telegram,English,1,Education
+Tax_Legitimate,TDS_Alert,App Notification,English,0,
+KYC_Suspension,24hr_Threat,SMS,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+KYC_Suspension,Call_Back,Email,English,1,IT
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+KYC_Legitimate,KYC Confirmation,WhatsApp,English,0,
+Electricity_Scam,Disconnection_930,SMS,English,1,IT
+Echallan_Legitimate,Registration Renewal,Email,English,0,
+Tax_Legitimate,General_Notification,Email,English,0,
+Tax_Refund_Scam,Profile_Upgrade,Call,English,1,IT
+Tax_Refund_Scam,Bank_Update,SMS,English,1,IT
+Job_Scam,Google_Review,SMS,English,1,Education
+Echallan_Scam,License_Cancel,SMS,English,1,IT
+KYC_Suspension,OTP_Theft,SMS,English,1,IT
+Echallan_Scam,Fine_Alert,Call,English,1,IT
+Digital_Arrest,Trafficking_Claim,SMS,English,1,IT
+Tax_Legitimate,ITR_Processing_Alert,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Passport_Status,App Notification,English,0,
+Job_Scam,Movie_Review,Telegram,English,1,Education
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Job_Scam,Indeed_Spoof,SMS,English,1,Education
+Job_Scam,TikTok_Likes,Email,English,1,Education
+KYC_Legitimate,Credit Transaction,SMS,English,0,
+Lottery_Legitimate,Amazon_Gift_Card,SMS,English,0,
+Digital_Arrest_Legitimate,Passport_Status,WhatsApp,English,0,
+Courier_Scam,Festive_Fraud,SMS,English,1,IT
+Digital_Arrest,Total_Control,Telegram,English,1,IT
+Courier_Legitimate,Tracking Alert,SMS,English,0,
+Job_Legitimate,Application_Status,Email,English,0,
+Echallan_Scam,QR_Scam,Telegram,English,1,IT
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Tax_Legitimate,Tax_Payment_Confirmation,WhatsApp,English,0,
+Electricity_Scam,Fake_Link,Call,English,1,IT
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Echallan_Scam,Court_Escalation,Email,English,1,IT
+Lottery_Scam,Amazon_Rewards,Telegram,English,1,Education
+Echallan_Scam,Speed_Camera,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Vaccination_Update,Email,English,0,
+KYC_Suspension,OTP_Theft,SMS,English,1,IT
+Digital_Arrest,Fine_Payment,WhatsApp,English,1,IT
+Job_Scam,Trust_Building,WhatsApp,English,1,Education
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+Echallan_Legitimate,Registration Renewal,SMS,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Echallan_Legitimate,VAHAN Notification,Email,English,0,
+KYC_Suspension,Profile_Update,Call,English,1,IT
+Job_Legitimate,Interview_Call,SMS,English,0,
+Job_Scam,HR_Spoof,Email,English,1,Education
+Job_Legitimate,Job_Recommendation,Email,English,0,
+Tax_Legitimate,General_Notification,WhatsApp,English,0,
+Electricity_Scam,Phishing_Link,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+KYC_Suspension,Mobile_Banking,Email,English,1,IT
+Electricity_Legitimate,General_Notification,SMS,English,0,
+Tax_Refund_Scam,Refund_Approved,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,Sanchar Saathi,English,0,
+Echallan_Scam,Due_Date,WhatsApp,English,1,IT
+KYC_Legitimate,Debit Transaction,Email,English,0,
+Courier_Scam,Return_Threat,SMS,English,1,IT
+Lottery_Scam,KBC_Draw,SMS,English,1,Education
+Echallan_Scam,Court_Summons,Call,English,1,IT
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Job_Scam,Survey_Task,Call,English,1,Education
+Job_Scam,Glassdoor_Spoof,Telegram,English,1,Education
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Echallan_Legitimate,E-Challan Notification,Official Portal,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,WhatsApp,English,0,
+Job_Legitimate,Application_Status,App Notification,English,0,
+Digital_Arrest,National_Security,WhatsApp,English,1,IT
+Tax_Refund_Scam,Malware_Link,WhatsApp,English,1,IT
+Lottery_Scam,Amazon_Rewards,SMS,English,1,Education
+Echallan_Scam,Lok_Adalat,Telegram,English,1,IT
+Job_Legitimate,Interview_Call,App Notification,English,0,
+Electricity_Legitimate,Payment_Confirmation,Email,English,0,
+Digital_Arrest,Social_Media_Crime,WhatsApp,English,1,IT
+Electricity_Scam,Spelling_Errors,SMS,English,1,IT
+KYC_Suspension,Verification,WhatsApp,English,1,IT
+Job_Scam,Indeed_Spoof,Email,English,1,Education
+Tax_Refund_Scam,KYC_Pending,SMS,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,SMS,English,0,
+Tax_Legitimate,ITR_Processing_Alert,Email,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,SMS,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,Email,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,Paytm,English,0,
+Electricity_Scam,Token_Payment,SMS,English,1,IT
+Echallan_Legitimate,Payment Confirmation,SMS,English,0,
+Electricity_Scam,TNEB_Spoof,SMS,English,1,IT
+Echallan_Scam,Fine_Payment,WhatsApp,English,1,IT
+Tax_Refund_Scam,Evasion_Alert,Call,English,1,IT
+Electricity_Scam,Billing_Update,SMS,English,1,IT
+Echallan_Scam,Signal_Jumping,Email,English,1,IT
+Tax_Refund_Scam,Filing_Error,Email,English,1,IT
+KYC_Legitimate,KYC Confirmation,WhatsApp,English,0,
+Tax_Refund_Scam,Unusual_Activity,WhatsApp,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Cyber_Awareness,Email,English,0,
+Echallan_Scam,Signal_Jumping,Telegram,English,1,IT
+Echallan_Scam,Fine_Payment,SMS,English,1,IT
+Electricity_Scam,Service_Suspension,SMS,English,1,IT
+KYC_Suspension,PAN_Expiry,SMS,English,1,IT
+Digital_Arrest_Legitimate,Security_Alert,App Notification,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,WhatsApp,English,0,
+Lottery_Scam,RBI_Clearance,Call,English,1,Education
+Job_Scam,Indeed_Spoof,Telegram,English,1,Education
+Echallan_Legitimate,VAHAN Notification,SMS,English,0,
+Electricity_Legitimate,Payment_Confirmation,WhatsApp,English,0,
+Job_Scam,Product_Booster,WhatsApp,English,1,Education
+Electricity_Scam,Disconnection_Brents,Call,English,1,IT
+Electricity_Legitimate,General_Notification,SMS,English,0,
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Echallan_Scam,Impound_Threat,WhatsApp,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Job_Scam,Emotional_Hook,Email,English,1,Education
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Job_Legitimate,Interview_Call,WhatsApp,English,0,
+Electricity_Legitimate,Disconnection_Notice,App Notification,English,0,
+Tax_Refund_Scam,Bank_Update,SMS,English,1,IT
+Electricity_Scam,Verification_Call,WhatsApp,English,1,IT
+Courier_Scam,Shipping_Error,Call,English,1,IT
+Echallan_Scam,Malware_Attachment,SMS,English,1,IT
+Job_Legitimate,Interview_Call,SMS,English,0,
+Lottery_Scam,Bank_Verification,Telegram,English,1,Education
+Electricity_Scam,Receipt_Verification,Email,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,PhonePe,English,0,
+Job_Legitimate,Application_Status,SMS,English,0,
+Tax_Legitimate,Refund_Notification,Email,English,0,
+Job_Scam,TikTok_Task,WhatsApp,English,1,Education
+Tax_Legitimate,General_Notification,Email,English,0,
+Job_Legitimate,Job_Recommendation,LinkedIn Forum,English,0,
+Lottery_Legitimate,Flipkart_SuperCoins,SMS,English,0,
+Courier_Scam,Fake_Customs,Call,English,1,IT
+Electricity_Legitimate,General_Notification,Official Website,English,0,
+KYC_Legitimate,Balance Alert,WhatsApp,English,0,
+Lottery_Scam,Gift_Card,Call,English,1,Education
+Lottery_Scam,Amazon_Pay,SMS,English,1,Education
+Digital_Arrest,Fake_Warrant,SMS,English,1,IT
+Job_Legitimate,Interview_Status,SMS,English,0,
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Job_Scam,YouTube_Task,WhatsApp,English,1,Education
+Tax_Legitimate,ITR_Filing_Confirmation,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Echallan_Legitimate,E-Challan Notification,Email,English,0,
+Tax_Refund_Scam,Malware_Link,WhatsApp,English,1,IT
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Electricity_Scam,TNEB_Spoof,WhatsApp,English,1,IT
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+KYC_Legitimate,Account Statement,Email,English,0,
+Job_Scam,YouTube_Task,Call,English,1,Education
+Courier_Scam,Festive_Fraud,SMS,English,1,IT
+Job_Legitimate,Job_Alert,SMS,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,Email,English,0,
+Job_Scam,YouTube_Task,WhatsApp,English,1,Education
+Lottery_Scam,Snapdeal_Spoof,Email,English,1,Education
+Tax_Refund_Scam,Underreported_Income,Email,English,1,IT
+Lottery_Scam,Cashback,WhatsApp,English,1,Education
+Electricity_Scam,Billing_Update,SMS,English,1,IT
+KYC_Legitimate,Credit Transaction,App Notification,English,0,
+Lottery_Legitimate,Credit_Card_Rewards,SMS,English,0,
+Lottery_Scam,Handling_Fee,SMS,English,1,Education
+Echallan_Scam,Payment_Failed,SMS,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,WhatsApp,English,0,
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Lottery_Scam,Point_Redemption,WhatsApp,English,1,Education
+Echallan_Legitimate,E-Challan Notification,WhatsApp,English,0,
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Electricity_Scam,Token_Payment,Email,English,1,IT
+Digital_Arrest,NCB_Spoof,Email,English,1,IT
+KYC_Suspension,Termination_Threat,WhatsApp,English,1,IT
+Job_Scam,eBay_Task,Email,English,1,Education
+Job_Scam,VIP_Task,Call,English,1,Education
+Tax_Refund_Scam,Database_Failure,Email,English,1,IT
+Echallan_Legitimate,Registration Renewal,WhatsApp,English,0,
+Tax_Legitimate,GST_Registration,SMS,English,0,
+Tax_Legitimate,Refund_Notification,WhatsApp,English,0,
+Digital_Arrest,NCB_Spoof,Call,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,Email,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,App Notification,English,0,
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Echallan_Scam,Impound_Threat,Email,English,1,IT
+Tax_Legitimate,ITR_Filing_Confirmation,Official Portal,English,0,
+Digital_Arrest,Threat_Family,Email,English,1,IT
+Tax_Legitimate,Refund_Notification,WhatsApp,English,0,
+Job_Legitimate,Job_Alert,SMS,English,0,
+Job_Scam,Trust_Building,Call,English,1,Education
+Lottery_Legitimate,Flipkart_SuperCoins,SMS,English,0,
+Job_Legitimate,Job_Alert,App Notification,English,0,
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Courier_Scam,Fake_Customs,Telegram,English,1,IT
+Echallan_Scam,Overspeeding,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Passport_Status,SMS,English,0,
+Job_Legitimate,OTP_Alert,Naukri Help,English,0,
+KYC_Legitimate,Balance Alert,WhatsApp,English,0,
+Job_Scam,Profile_Match,Call,English,1,Education
+Job_Scam,eBay_Task,WhatsApp,English,1,Education
+Tax_Legitimate,GST_Registration,App Notification,English,0,
+Courier_Scam,Festive_Fraud,WhatsApp,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,WhatsApp,English,0,
+KYC_Suspension,Service_Block,Telegram,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Lottery_Scam,Snapdeal_Spoof,WhatsApp,English,1,Education
+Echallan_Scam,UPI_Payment,Email,English,1,IT
+Electricity_Scam,Fake_Link,SMS,English,1,IT
+Tax_Refund_Scam,KYC_Pending,Telegram,English,1,IT
+Job_Scam,YouTube_Task,Email,English,1,Education
+Tax_Refund_Scam,Investigation,Email,English,1,IT
+Echallan_Scam,RC_Suspension,SMS,English,1,IT
+Lottery_Legitimate,Credit_Card_Rewards,WhatsApp,English,0,
+KYC_Suspension,Mandatory_Update,SMS,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Electricity_Scam,Billing_Update,WhatsApp,English,1,IT
+Job_Legitimate,OTP_Alert,Email,English,0,
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Echallan_Scam,Court_Escalation,WhatsApp,English,1,IT
+KYC_Suspension,Threat_Lock,SMS,English,1,IT
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Courier_Legitimate,Tracking Alert,App Notification,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,WhatsApp,English,0,
+Courier_Scam,Failed_Contact,Email,English,1,IT
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Tax_Refund_Scam,GST_Suspension,SMS,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,Email,English,0,
+Electricity_Scam,App_Download,Call,English,1,IT
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Job_Scam,Instagram_Task,Email,English,1,Education
+Lottery_Legitimate,Paytm_Wallet_Cashback,App Notification,English,0,
+Digital_Arrest_Legitimate,Document_Confirmation,DigiLocker,English,0,
+KYC_Suspension,Account_Review,Telegram,English,1,IT
+KYC_Legitimate,Balance Alert,WhatsApp,English,0,
+Lottery_Scam,Ecom_Reward,SMS,English,1,Education
+Tax_Legitimate,GST_Return_Filing,Official Portal,English,0,
+Tax_Refund_Scam,Underreported_Income,Email,English,1,IT
+Digital_Arrest_Legitimate,Cyber_Awareness,WhatsApp,English,0,
+KYC_Legitimate,UPI Confirmation,App Notification,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,App Notification,English,0,
+Digital_Arrest,National_Security,Telegram,English,1,IT
+Echallan_Legitimate,Payment Confirmation,Official Portal,English,0,
+Tax_Legitimate,General_Notification,SMS,English,0,
+Electricity_Scam,Phishing_Link,SMS,English,1,IT
+Courier_Legitimate,Delivery Confirmation,WhatsApp,English,0,
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+KYC_Suspension,PAN_Expiry,Call,English,1,IT
+Echallan_Legitimate,E-Challan Notification,App Notification,English,0,
+Digital_Arrest,Hacking_Claim,SMS,English,1,IT
+Tax_Legitimate,OTP_Alert,Email,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+Echallan_Legitimate,E-Challan Notification,Official Portal,English,0,
+Lottery_Scam,Bank_Verification,SMS,English,1,Education
+Digital_Arrest,Fine_Payment,Telegram,English,1,IT
+Echallan_Scam,Speed_Camera,Call,English,1,IT
+Job_Legitimate,Interview_Status,Email,English,0,
+Tax_Legitimate,OTP_Alert,Email,English,0,
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Courier_Scam,Tracking_Link,WhatsApp,English,1,IT
+KYC_Legitimate,Balance Alert,SMS,English,0,
+Job_Scam,Investment_Task,Call,English,1,Education
+Echallan_Scam,Impound_Threat,SMS,English,1,IT
+Echallan_Scam,Signal_Jumping,WhatsApp,English,1,IT
+Lottery_Scam,KBC_Draw,Email,English,1,Education
+Job_Legitimate,Interview_Status,Email,English,0,
+Job_Legitimate,Application_Status,SMS,English,0,
+Job_Scam,Crypto_Payment,Email,English,1,Education
+Tax_Refund_Scam,APK_Malware,WhatsApp,English,1,IT
+Job_Scam,Glassdoor_Spoof,SMS,English,1,Education
+Electricity_Legitimate,Bill_Generation_Alert,WhatsApp,English,0,
+Echallan_Legitimate,E-Challan Notification,Email,English,0,
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,App Notification,English,0,
+Job_Legitimate,Job_Alert,SMS,English,0,
+Electricity_Scam,Urgent_Threat,Call,English,1,IT
+Electricity_Legitimate,Bill_Generation_Alert,Official Website,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Tax_Legitimate,GST_Return_Filing,App Notification,English,0,
+Electricity_Scam,SMS_Smishing,SMS,English,1,IT
+KYC_Legitimate,Credit Transaction,SMS,English,0,
+Tax_Refund_Scam,Document_Verification,WhatsApp,English,1,IT
+Digital_Arrest,Passport_Cancel,Email,English,1,IT
+Echallan_Legitimate,Fastag Alert,Email,English,0,
+Courier_Legitimate,Out for Delivery,SMS,English,0,
+Courier_Legitimate,Out for Delivery,WhatsApp,English,0,
+Lottery_Legitimate,Paytm_UPI_Reward,Paytm,English,0,
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Lottery_Scam,Gift_Card,SMS,English,1,Education
+KYC_Suspension,Final_Notice,Telegram,English,1,IT
+Electricity_Legitimate,Payment_Confirmation,SMS,English,0,
+Job_Legitimate,Recruiter_Action,Naukri Help,English,0,
+Courier_Scam,Failed_Delivery,Email,English,1,IT
+Echallan_Scam,Lok_Adalat,Call,English,1,IT
+Echallan_Scam,Mobile_Update,SMS,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Electricity_Scam,Service_Suspension,Email,English,1,IT
+Job_Scam,TikTok_Task,Telegram,English,1,Education
+Digital_Arrest,Fake_Warrant,SMS,English,1,IT
+KYC_Suspension,Service_Block,SMS,English,1,IT
+Courier_Scam,Shipping_Error,Telegram,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+KYC_Suspension,24hr_Threat,Email,English,1,IT
+Electricity_Legitimate,Disconnection_Notice,SMS,English,0,
+Tax_Legitimate,ITR_Filing_Confirmation,WhatsApp,English,0,
+Lottery_Legitimate,Amazon_Pay_Cashback,WhatsApp,English,0,
+Lottery_Scam,Web_Winner,Call,English,1,Education
+Digital_Arrest,Customs_Fraud,Email,English,1,IT
+Echallan_Legitimate,Payment Confirmation,App Notification,English,0,
+Lottery_Scam,Snapdeal_Spoof,SMS,English,1,Education
+Echallan_Scam,Parivahan_Spoof,Email,English,1,IT
+KYC_Legitimate,KYC Confirmation,SMS,English,0,
+KYC_Legitimate,UPI Confirmation,WhatsApp,English,0,
+Job_Scam,Trust_Building,Call,English,1,Education
+Tax_Legitimate,ITR_Filing_Confirmation,Email,English,0,
+Digital_Arrest_Legitimate,OTP_Alert,WhatsApp,English,0,
+Lottery_Scam,Ecom_Reward,Email,English,1,Education
+Digital_Arrest_Legitimate,Aadhaar_Update,Email,English,0,
+Electricity_Legitimate,Bill_Generation_Alert,Email,English,0,
+KYC_Legitimate,Credit Transaction,WhatsApp,English,0,
+Echallan_Scam,Speed_Camera,Telegram,English,1,IT
+Digital_Arrest_Legitimate,Security_Alert,Email,English,0,
+Tax_Refund_Scam,Filing_Error,Call,English,1,IT
+Job_Scam,VIP_Task,Email,English,1,Education
+Echallan_Scam,QR_Scam,WhatsApp,English,1,IT
+Echallan_Scam,Discount_Trap,SMS,English,1,IT
+Job_Scam,Google_Review,Call,English,1,Education
+Job_Legitimate,Interview_Status,Company Career Page,English,0,
+Job_Legitimate,Job_Alert,App Notification,English,0,
+Courier_Legitimate,Delivery Confirmation,Email,English,0,
+Electricity_Legitimate,Smart_Meter_Notification,WhatsApp,English,0,
+Lottery_Scam,Gadget_Prize,Telegram,English,1,Education
+Electricity_Scam,WhatsApp_Update,Call,English,1,IT
+Lottery_Scam,Railways_Spoof,Email,English,1,Education
+KYC_Suspension,Temporary_Lock,SMS,English,1,IT
+Digital_Arrest,Threat_Family,Call,English,1,IT
+Job_Legitimate,Job_Recommendation,Email,English,0,
+Electricity_Scam,Receipt_Verification,Call,English,1,IT
+Courier_Scam,Tracking_Link,SMS,English,1,IT
+Job_Legitimate,Assessment_Alert,App Notification,English,0,
+Courier_Scam,Identity_Verification,SMS,English,1,IT
+Digital_Arrest_Legitimate,Document_Confirmation,Email,English,0,
+KYC_Suspension,SBI_YONO,SMS,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Lottery_Legitimate,PhonePe_Cashback,Email,English,0,
+Echallan_Scam,Court_Summons,Call,English,1,IT
+Job_Legitimate,Interview_Status,App Notification,English,0,
+Digital_Arrest,Money_Laundering,Call,English,1,IT
+Echallan_Scam,Helmet_Violation,SMS,English,1,IT
+Tax_Refund_Scam,Evasion_Alert,Call,English,1,IT
+Courier_Legitimate,Booking,Email,English,0,
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+Tax_Legitimate,Tax_Payment_Confirmation,CA Forum,English,0,
+Lottery_Scam,Mobile_Lucky,SMS,English,1,Education
+Tax_Refund_Scam,Investigation,WhatsApp,English,1,IT
+Tax_Legitimate,General_Notification,App Notification,English,0,
+Electricity_Scam,Service_Suspension,SMS,English,1,IT
+Tax_Refund_Scam,Malware_Link,SMS,English,1,IT
+Digital_Arrest,Passport_Cancel,WhatsApp,English,1,IT
+KYC_Suspension,Call_Back,Call,English,1,IT
+Job_Scam,Voucher_Hook,Call,English,1,Education
+KYC_Suspension,SBI_Spoof,Email,English,1,IT
+Courier_Scam,Identity_Verification,Email,English,1,IT
+KYC_Legitimate,OTP,App Notification,English,0,
+Echallan_Scam,QR_Scam,WhatsApp,English,1,IT
+Job_Scam,Indeed_Spoof,SMS,English,1,Education
+Tax_Refund_Scam,Tax_Credit,Email,English,1,IT
+Courier_Scam,Prize_Delivery,SMS,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Courier_Legitimate,Out for Delivery,Email,English,0,
+Tax_Refund_Scam,Penalty_Threat,SMS,English,1,IT
+Job_Legitimate,Application_Status,SMS,English,0,
+Courier_Scam,Festive_Fraud,Telegram,English,1,IT
+Lottery_Scam,RBI_Clearance,Telegram,English,1,Education
+Job_Legitimate,Job_Recommendation,WhatsApp,English,0,
+Tax_Legitimate,Refund_Notification,WhatsApp,English,0,
+Courier_Scam,Festive_Fraud,WhatsApp,English,1,IT
+Courier_Legitimate,Out for Delivery,App Notification,English,0,
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
+Job_Legitimate,Interview_Call,Email,English,0,
+Echallan_Legitimate,Registration Renewal,Email,English,0,
+Digital_Arrest_Legitimate,Aadhaar_Update,App Notification,English,0,
+Job_Scam,Voucher_Hook,SMS,English,1,Education
+KYC_Legitimate,Credit Transaction,SMS,English,0,
+Courier_Scam,Missed_Parcel,WhatsApp,English,1,IT
+Digital_Arrest_Legitimate,Service_Notification,App Notification,English,0,
+Echallan_Legitimate,VAHAN Notification,App Notification,English,0,
+Electricity_Scam,System_Update,Call,English,1,IT
+Tax_Refund_Scam,Penalty_Threat,WhatsApp,English,1,IT
+Job_Scam,Glassdoor_Spoof,WhatsApp,English,1,Education
+Job_Scam,Amazon_WFH,Telegram,English,1,Education
+Echallan_Scam,Court_Summons,SMS,English,1,IT
+Lottery_Legitimate,PhonePe_Cashback,App Notification,English,0,
+Courier_Legitimate,Delivery Confirmation,SMS,English,0,
+Echallan_Scam,Fine_Payment,Email,English,1,IT
+Digital_Arrest_Legitimate,Document_Confirmation,App Notification,English,0,
+Digital_Arrest_Legitimate,Service_Notification,SMS,English,0,
+KYC_Legitimate,UPI Confirmation,SMS,English,0,
+Echallan_Scam,Blacklisted_Vehicle,SMS,English,1,IT
+KYC_Legitimate,Credit Transaction,Email,English,0,
+Electricity_Scam,WhatsApp_Update,WhatsApp,English,1,IT
+Courier_Scam,Customs_Fee,Telegram,English,1,IT
+KYC_Suspension,Limit_Increase,WhatsApp,English,1,IT
+Job_Scam,Product_Booster,WhatsApp,English,1,Education
+Lottery_Legitimate,Amazon_Pay_Cashback,Amazon India,English,0,
+Echallan_Scam,License_Cancel,Email,English,1,IT
+Job_Scam,Product_Booster,SMS,English,1,Education
+Echallan_Legitimate,VAHAN Notification,WhatsApp,English,0,
